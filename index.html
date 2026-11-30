@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI Bot Templates — Free AI bot templates. A new one every week.</title>
 <meta name="description" content="One person. A full executive team of AI bots. Hank Jackson is releasing his bot crew as free templates for Grok Bot, one a week, in org-chart order.">
-<meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#05070f">
 <link rel="icon" href="assets/hank-s-chief-of-staff.webp">
 <style>
@@ -316,15 +315,20 @@ const BOTS=[
  {d:'Tue Oct 27',n:'APA League Manager',r:'APA 8-ball league coach',a:'apa-league-manager',u:'WkF4p8ua77SFiFGUlmeST',p:'2115114176121037177'},
  {d:'Tue Oct 27',n:'Side Hustle Builder',r:'Turns one idea into a running side venture',a:null,u:'V-ddYBdTCYNFbaEEZEFh5',p:'2114708880504524914',x:'Not financial advice'},
  {d:'Tue Oct 27',n:'Fantasy Football Manager',r:'Runs your weekly fantasy routine',a:null,u:'uoiE_88vRqI87wjEMg4Gh',p:'2115148347241816467'},
+ {d:'Tue Nov 3',n:'Sports Scout',r:'A daily sports-digest scout for any fan: picks a few genuinely interesting items on your teams and sports, and quietly watches your main team for breaking news.',a:'sports-scout',u:'u48XxowMdnReL-jw1xMIs',p:'2117794627902210342'},
  {d:'Tue Nov 3',n:'Family App Builder',r:'Build your family\'s own chores app, privately',a:null,tu:'https://x.ai/bot/ZAikMECAs4YnTeFJ-1Nyl',xu:'https://x.com/hjackson2/status/2117626452602466516',x:'Not legal advice'},
- {d:'Tue Nov 10',n:'Stockbroker',r:'Market research with a clear next step',a:'stockbroker',tu:'https://x.ai/bot/IeJQOfdKhFvaiGy1-sLaF',xu:'https://x.com/hjackson2/status/2120870988229259765',x:'Not investment advice'}
+ {d:'Tue Nov 10',n:'Stockbroker',r:'Market research with a clear next step',a:'stockbroker',tu:'https://x.ai/bot/IeJQOfdKhFvaiGy1-sLaF',xu:'https://x.com/hjackson2/status/2120870988229259765',x:'Not investment advice'},
+ {d:'Tue Nov 10',n:'Workout',r:'A practical workout coach that builds training plans around the equipment you have, tracks your sets and cardio, and suggests when to add or hold weight. Not medical advice.',a:'workout',u:'1IvxISrOUfo1hmmYZuFCn',p:'2120215882114732309'},
+ {d:'Tue Nov 17',n:'Chef',r:'A home meals lead for your household: menus, recipes, grocery lists, rough macros from meal photos, and a weekly takeout night with a group vote. It never pays or places an order without your OK.',a:'chef',u:'cop4ddiuxN5gMggboWHM4',p:'2122812833347801214'},
+ {d:'Tue Nov 24',n:'Travel Agent',r:'Researches and compares flights and places to stay, builds day-by-day trip itineraries, and tracks fares and day-of flight status for you and your household. It never books, pays, or messages anyone without your direct OK.',a:'travel-agent',u:'X9JkXWAiom2aNXEK26jrD'},
+ {d:'Tue Nov 24',n:'The Morning Newspaper',r:'A personal morning briefing built from your email, calendar, X, the web, and your other bots\' daily feeds, with a clickable link on every item. Tech and sports by default, no politics.',a:'the-morning-newspaper',u:'UUt3NBx5OtQRWokPAINzd'}
 ];
 const LIVE=new Set(BOTS.map(b=>b.n));
-const SLUG={'Chief of Staff':'chief-of-staff','Entrepreneur':'entrepreneur','Health Coach':'health-coach','Chief Administrative Officer':'chief-administrative-officer','Concierge':'concierge','Sports Agent':'sports-agent','CTO':'chief-technology-officer','CFO':'chief-financial-officer','Legal Advisor':'legal-advisor','APA League Manager':'apa-league-manager','Side Hustle Builder':'side-hustle-builder','Fantasy Football Manager':'fantasy-football-manager','Family App Builder':'family-app-builder','Stockbroker':'stockbroker'};
+const SLUG={'Chief of Staff':'chief-of-staff','Entrepreneur':'entrepreneur','Health Coach':'health-coach','Chief Administrative Officer':'chief-administrative-officer','Concierge':'concierge','Sports Agent':'sports-agent','CTO':'chief-technology-officer','CFO':'chief-financial-officer','Legal Advisor':'legal-advisor','APA League Manager':'apa-league-manager','Side Hustle Builder':'side-hustle-builder','Fantasy Football Manager':'fantasy-football-manager','Sports Scout':'sports-scout','Family App Builder':'family-app-builder','Stockbroker':'stockbroker','Workout':'workout','Chef':'chef','Travel Agent':'travel-agent','The Morning Newspaper':'the-morning-newspaper'};
 const ORG=[
  {n:'Entrepreneur',a:'entrepreneur',t:[['Side Hustle Builder',null],['Stockbroker','stockbroker']]},
  {n:'Health Coach',a:'health-coach',t:[['Chef','chef'],['Takeout Ordering','takeout-ordering'],['Whole Foods Shopper','whole-foods-shopper'],['Workout','workout']]},
- {n:'Chief Administrative Officer',s:'CAO',a:'chief-administrative-officer',t:[['Household','household'],['Photos Bot','photos-bot'],['Real Estate Research','real-estate-research'],['Travel Agent','travel-agent'],['Morning Newspaper','the-morning-newspaper'],['Spam Purge','spam-purge']]},
+ {n:'Chief Administrative Officer',s:'CAO',a:'chief-administrative-officer',t:[['Household','household'],['Photos Bot','photos-bot'],['Real Estate Research','real-estate-research'],['Travel Agent','travel-agent'],['The Morning Newspaper','the-morning-newspaper'],['Spam Purge','spam-purge']]},
  {n:'Concierge',a:'concierge',t:[]},
  {n:'Sports Agent',a:'sports-agent',t:[['Sports Scout','sports-scout'],['APA League Manager','apa-league-manager'],['Fantasy Football Manager',null]]},
  {n:'CTO',a:'chief-technology-officer',t:[['Technology Researcher','technology-researcher'],['Family App Builder',null]]},
@@ -341,7 +345,7 @@ document.getElementById('orgtree').innerHTML=h+'</div>';
 document.getElementById('crewCount').dataset.count=count;
 // cards
 const groups={};BOTS.forEach(b=>(groups[b.d]=groups[b.d]||[]).push(b));
-let dh='';for(const d in groups){dh+=`<div class="drop reveal"><h3>${d}</h3><div class="cards">${groups[d].map(b=>`<article class="card"><div class="top">${av(b.a,b.n)}<div><h4>${b.n}</h4><div class="role">${b.r}</div></div></div><span class="pill">Released · free</span>${b.x?`<span class="disc">${b.x}</span>`:''}<div class="row"><a class="btn p sm" href="${b.tu||'https://x.ai/bot/'+b.u}" rel="noopener" aria-label="Get the ${b.n} template">Get the template</a><a class="btn g sm" href="${b.xu||'https://x.com/hjackson2/status/'+b.p}" rel="noopener" aria-label="${b.n} X launch post">X launch post</a></div><a class="storylink" href="bots/${SLUG[b.n]}/" aria-label="Read the ${b.n} story">Read its story →</a></article>`).join('')}</div></div>`}
+let dh='';for(const d in groups){dh+=`<div class="drop reveal"><h3>${d}</h3><div class="cards">${groups[d].map(b=>`<article class="card"><div class="top">${av(b.a,b.n)}<div><h4>${b.n}</h4><div class="role">${b.r}</div></div></div><span class="pill">Released · free</span>${b.x?`<span class="disc">${b.x}</span>`:''}<div class="row"><a class="btn p sm" href="${b.tu||'https://x.ai/bot/'+b.u}" rel="noopener" aria-label="Get the ${b.n} template">Get the template</a>${(b.xu||b.p)?`<a class="btn g sm" href="${b.xu||('https://x.com/hjackson2/status/'+b.p)}" rel="noopener" aria-label="${b.n} X launch post">X launch post</a>`:''}</div><a class="storylink" href="bots/${SLUG[b.n]}/" aria-label="Read the ${b.n} story">Read its story →</a></article>`).join('')}</div></div>`}
 dh+=`<div class="drop reveal"><h3>Next · every Tuesday</h3><div class="cards"><article class="card" style="border-style:dashed;justify-content:center"><h4>New bot every Tuesday.</h4><div class="role">Working through each team in org-chart order.</div><div class="row"><a class="btn g sm" href="https://x.com/hjackson2" rel="noopener">Follow on X for the drop</a></div></article></div></div>`;
 document.getElementById('drops').innerHTML=dh;
 // faces
