@@ -166,6 +166,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .line .lbl{position:absolute;top:286px;font:600 11px ui-monospace,monospace;letter-spacing:.12em;color:var(--mu)}
 @media (max-width:700px){.line{height:300px}.stn{width:76px}.stn .av{width:48px;height:48px}.stn b{font-size:11px}.stn small{display:none}.line .stations{padding:18px 2% 0}.beam{height:70px}.belt{top:230px}.tk{top:182px;font-size:12px}.line .lbl{top:262px}}
 @media (prefers-reduced-motion:reduce){.tk{position:static;display:inline-block;margin:4px;background:#0c2a22;border-color:#3dffa8;color:#c9ffe9}.tk:after{opacity:1}.line .tasks{position:absolute;top:196px;left:0;right:0;text-align:center}}
+/* Latest episode banner (homepage hero). Weekly copy is the LATEST EPISODE block in the hero. */
+.lep{grid-column:1/-1;display:flex;align-items:center;gap:16px 22px;flex-wrap:wrap;border:1px solid #3ee6ff55;border-radius:var(--r);padding:18px 22px;background:radial-gradient(120% 160% at 0% 0%,#3ee6ff24,transparent 48%),linear-gradient(160deg,#121c3ce6,#070a16e8);box-shadow:0 16px 44px #02040a99,inset 0 0 0 1px #ffffff0d;backdrop-filter:blur(10px)}
+.lep-play{width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 8px 28px #3ee6ff44}
+.lep-play:after{content:"";border-left:16px solid #05070f;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.lep-copy{flex:1;min-width:min(100%,240px)}
+.lep-title{margin:10px 0 6px;font-size:clamp(22px,2.6vw,32px);line-height:1.12;letter-spacing:-.03em;font-weight:800}
+.lep-line{margin:0;color:var(--mu);font-size:16px;max-width:68ch}
+.lep .ctas{margin:0;flex:none}
+@media (max-width:700px){.lep{padding:16px;align-items:flex-start}.lep .ctas{width:100%}.lep .ctas .btn{flex:1;justify-content:center}}
+@media (max-width:560px){.lep-play{width:42px;height:42px}.lep-play:after{border-left-width:13px;border-top-width:8px;border-bottom-width:8px}.lep .ctas{flex-direction:column}.lep .ctas .btn{width:100%}.lep-line{font-size:15px}}
 </style>
 <link rel="stylesheet" href="assets/community.css"><style>:root{--cm-line:#1d2a4a;--cm-card:#0e1428cc;--cm-mute:#93a0c2;--cm-accent:#3ee6ff}</style>
 </head>
@@ -180,6 +190,45 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <header class="hero" id="top">
  <canvas id="net" aria-hidden="true"></canvas>
  <div class="wrap">
+  <!--
+    LATEST EPISODE — update this object each week. Nothing else on the page needs to change.
+    episode   Number in "Episode N is out now" and "Watch Episode N"
+    season    Number in the title. Change only when a new season starts.
+    watchUrl  Primary button. Opens in a new tab.
+    "All episodes" always links to /crew-log/.
+  -->
+  <section class="lep" id="latest-episode" aria-label="Latest episode"></section>
+  <script>
+  (function () {
+    var LATEST_EPISODE = {
+      episode: 1,
+      season: 1,
+      watchUrl: "https://youtu.be/VLur8QVHFQc"
+    };
+    var root = document.getElementById("latest-episode");
+    var episode = Number(LATEST_EPISODE.episode);
+    var season = Number(LATEST_EPISODE.season);
+    var watchUrl = String(LATEST_EPISODE.watchUrl || "").trim();
+    if (!root || !Number.isInteger(episode) || episode < 1 || episode > 999) return;
+    if (!Number.isInteger(season) || season < 1 || season > 99) return;
+    var parsed;
+    try { parsed = new URL(watchUrl); } catch (e) { return; }
+    if (parsed.protocol !== "https:") return;
+    var href = watchUrl.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+    root.setAttribute("aria-labelledby", "latest-ep-title");
+    root.innerHTML =
+      '<span class="lep-play" aria-hidden="true"></span>' +
+      '<div class="lep-copy">' +
+        '<span class="eyebrow"><span class="dot" aria-hidden="true"></span>Latest episode</span>' +
+        '<p class="lep-title" id="latest-ep-title">Build Bots Better: <span class="grad">The Crew Log</span>, Season ' + season + '</p>' +
+        '<p class="lep-line">Episode ' + episode + ' is out now. One true story and one lesson per episode on building a bot crew. Made with AI tools.</p>' +
+      '</div>' +
+      '<div class="ctas">' +
+        '<a class="btn p" href="' + href + '" target="_blank" rel="noopener noreferrer">Watch Episode ' + episode + '</a>' +
+        '<a class="btn g" href="/crew-log/">All episodes</a>' +
+      '</div>';
+  })();
+  </script>
   <div>
    <span class="eyebrow"><span class="dot"></span>New bot every Tuesday.</span>
    <h1>One person.<br><span class="grad">A full executive team</span><br>of AI bots.</h1>
