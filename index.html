@@ -259,7 +259,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <main id="main">
 <div class="wrap">
  <div class="stats" aria-label="Facts">
-  <div class="stat"><div class="n" data-count="9">0</div><div class="l">templates released so far</div></div>
+  <div class="stat"><div class="n" data-count="19">0</div><div class="l">templates released so far</div></div>
   <div class="stat"><div class="n">$<span data-count="0">0</span></div><div class="l">price, every template is free</div></div>
   <div class="stat"><div class="n"><span data-count="1">0</span>/wk</div><div class="l">new template each week</div></div>
   <div class="stat"><div class="n" data-count="0" id="crewCount">0</div><div class="l">bots in the crew on this chart</div></div>
@@ -400,12 +400,12 @@ const BOTS=[
 const LIVE=new Set(BOTS.map(b=>b.n));
 const SLUG={'Chief of Staff':'chief-of-staff','Entrepreneur':'entrepreneur','Health Coach':'health-coach','Chief Administrative Officer':'chief-administrative-officer','Concierge':'concierge','Sports Agent':'sports-agent','CTO':'chief-technology-officer','CFO':'chief-financial-officer','Legal Advisor':'legal-advisor','APA League Manager':'apa-league-manager','Side Hustle Builder':'side-hustle-builder','Fantasy Football Manager':'fantasy-football-manager','Sports Scout':'sports-scout','Family App Builder':'family-app-builder','Stockbroker':'stockbroker','Workout':'workout','Chef':'chef','Travel Agent':'travel-agent','The Morning Newspaper':'the-morning-newspaper'};
 const ORG=[
- {n:'Entrepreneur',a:'entrepreneur',t:[['Side Hustle Builder','side-hustle-builder'],['Stockbroker','stockbroker']]},
+ {n:'Entrepreneur',a:'entrepreneur',t:[['Side Hustle Builder','side-hustle-builder'],['Stockbroker','stockbroker'],['Family App Builder','family-app-builder']]},
  {n:'Health Coach',a:'health-coach',t:[['Chef','chef'],['Takeout Ordering','takeout-ordering'],['Whole Foods Shopper','whole-foods-shopper'],['Workout','workout']]},
  {n:'Chief Administrative Officer',s:'CAO',a:'chief-administrative-officer',t:[['Household','household'],['Photos Bot','photos-bot'],['Real Estate Research','real-estate-research'],['Travel Agent','travel-agent'],['The Morning Newspaper','the-morning-newspaper'],['Spam Purge','spam-purge']]},
  {n:'Concierge',a:'concierge',t:[]},
  {n:'Sports Agent',a:'sports-agent',t:[['Sports Scout','sports-scout'],['APA League Manager','apa-league-manager'],['Fantasy Football Manager','fantasy-football-manager']]},
- {n:'CTO',a:'chief-technology-officer',t:[['Technology Researcher','technology-researcher'],['Family App Builder','family-app-builder']]},
+ {n:'CTO',a:'chief-technology-officer',t:[['Technology Researcher','technology-researcher']]},
  {n:'CFO',a:'chief-financial-officer',t:[]},
  {n:'Legal Advisor',a:'legal-advisor',t:[]}
 ];
