@@ -6,7 +6,13 @@
 <title>AI Bot Templates — Free AI bot templates. A new one every week.</title>
 <meta name="description" content="One person. A full executive team of AI bots. Hank Jackson is releasing his bot crew as free templates for Grok Bot, one a week, in org-chart order.">
 <meta name="theme-color" content="#05070f">
-<link rel="icon" href="assets/hank-s-chief-of-staff.webp">
+<link rel="icon" href="assets/chief-of-staff.webp" type="image/webp">
+<link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-hank-cos-800-mobile.webp" media="(max-width: 800px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-hank-cos-1280.webp" media="(min-width: 801px) and (max-width: 1280px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-hank-cos-2000.webp" media="(min-width: 1281px) and (max-width: 2000px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-hank-cos-2560.webp" media="(min-width: 2001px)" fetchpriority="high">
 <style>
 :root{--bg:#05070f;--bg2:#0a0f1f;--card:#0e1428cc;--line:#1d2a4a;--tx:#e8ecf8;--mu:#93a0c2;--c1:#3ee6ff;--c2:#8b5cff;--c3:#ffcc4d;--ok:#3dffa8;--r:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -27,10 +33,12 @@ nav .links a{text-decoration:none}nav .links a:hover{color:var(--tx)}
 .btn.g{border:1px solid #ffffff30;color:var(--tx);background:#ffffff08}.btn.g:hover{background:#ffffff14}
 .btn.sm{padding:8px 16px;font-size:13px}
 /* hero */
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 70px;overflow:hidden}
-#net{position:absolute;inset:0;width:100%;height:100%}
-.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 40%,transparent 0,#05070f 75%),linear-gradient(transparent 70%,var(--bg));pointer-events:none}
-.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero{position:relative;padding:80px 0 36px;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.28;pointer-events:none}
+.hero-shot{position:relative;z-index:1;display:block;width:min(100%,2560px);margin:0 auto}
+.hero-shot img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center 42%;background:#05070f}
+.hero-copy{position:relative;z-index:2;max-width:740px;padding-top:28px}
+.hero .lep{position:relative;z-index:2;margin-top:8px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--c1);padding:8px 14px;border:1px solid #3ee6ff40;border-radius:999px;background:#3ee6ff0d}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 12px var(--ok);animation:pulse 2s infinite}
 @keyframes pulse{50%{opacity:.35}}
@@ -40,19 +48,15 @@ h1{font-size:clamp(40px,6.2vw,80px);line-height:1.02;letter-spacing:-.035em;marg
 .lead b{color:var(--tx)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 22px}
 .tag{font:500 14px ui-monospace,Menlo,monospace;color:var(--mu)}.tag span{color:var(--c3)}
-/* orbit */
-.orbit{position:relative;aspect-ratio:1;max-width:460px;width:100%;margin:auto}
-.orbit .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed #3ee6ff30}
-.orbit .ring.r2{inset:18%;border-color:#8b5cff40}
-.orbit .core{position:absolute;inset:36%;border-radius:50%;padding:4px;background:conic-gradient(var(--c1),var(--c2),var(--c3),var(--c1));animation:spin 8s linear infinite;box-shadow:0 0 60px #3ee6ff55}
-.orbit .core img{width:100%;height:100%;border-radius:50%;animation:spin 8s linear infinite reverse}
-.orbit .sat{position:absolute;width:15%;aspect-ratio:1;left:42.5%;top:42.5%;animation:orb 40s linear infinite}
-.orbit .sat img{width:100%;height:100%;border-radius:50%;border:2px solid #3ee6ff80;box-shadow:0 0 22px #3ee6ff40;animation:spin 40s linear infinite reverse}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes orb{from{transform:rotate(var(--a)) translateX(var(--d)) }to{transform:rotate(calc(var(--a) + 360deg)) translateX(var(--d))}}
-.orbit .sat img{transform-origin:center}
+.chap .av{width:72px;height:72px;margin-bottom:14px;border-color:var(--c1)}
+.crewmini{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.crewmini img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #3ee6ff80;background:#0a0f1f}
+.owner{display:flex;gap:22px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:24px;padding:28px;background:linear-gradient(160deg,#0e1530,#070a16)}
+.owner img{width:160px;height:160px;border-radius:28px;object-fit:cover;border:2px solid var(--c1);box-shadow:0 0 0 4px #3ee6ff1f;background:#0a0f1f;flex:none}
+.owner h2{margin:6px 0 8px}
+@media (max-width:700px){.owner{flex-direction:column;text-align:center}.owner .ctas{justify-content:center}.hero-copy{padding-top:18px}}
 /* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-30px;position:relative;z-index:3}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:8px;position:relative;z-index:3}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;backdrop-filter:blur(8px)}
 .stat .n{font-size:44px;font-weight:850;letter-spacing:-.03em;line-height:1}
 .stat .l{color:var(--mu);font-size:14px;margin-top:6px}
@@ -73,23 +77,23 @@ h2{font-size:clamp(30px,4vw,50px);line-height:1.08;letter-spacing:-.03em;margin:
 .legend{display:flex;gap:18px;justify-content:center;font-size:13px;color:var(--mu);margin-bottom:22px;position:relative;flex-wrap:wrap}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
 .node{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
-.av{width:64px;height:64px;border-radius:50%;object-fit:cover;background:#0d1430;border:2px solid #2a3a66;flex:none}
+.av{width:96px;height:96px;border-radius:50%;object-fit:cover;background:#0a0f1f;border:2px solid #2a3a66;flex:none}
 .node.live .av{border-color:var(--c1);box-shadow:0 0 0 4px #3ee6ff1f,0 0 26px #3ee6ff66}
 .node.next .av{border-color:var(--c3);box-shadow:0 0 0 4px #ffcc4d22,0 0 26px #ffcc4d66;animation:nextp 2.2s infinite}
 @keyframes nextp{50%{box-shadow:0 0 0 8px #ffcc4d10,0 0 36px #ffcc4d99}}
-.node.dim .av{filter:grayscale(1) brightness(.45);border-style:dashed}
-.node .nm{font-size:13px;font-weight:650;line-height:1.2;max-width:110px}
+.node.dim .av{filter:grayscale(.2) brightness(.92);opacity:.78;border-style:dashed}
+.node .nm{font-size:13px;font-weight:650;line-height:1.2;max-width:124px}
 .node.dim .nm{color:#6b7799}
 .node .st{font:600 10px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
 .node.next .st{color:var(--c3)}.node.dim .st{color:#55607f}
 .cos{display:flex;justify-content:center;position:relative}
-.cos .av{width:96px;height:96px}
+.cos .av{width:128px;height:128px}
 .trunk{width:2px;height:28px;margin:8px auto 0;background:linear-gradient(var(--c1),#3ee6ff40)}
 .directs{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;position:relative;padding-top:28px;border-top:2px solid #3ee6ff40;margin:0 4%}
 .directs>.col{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px}
 .directs>.col:before{content:"";position:absolute;top:-28px;left:50%;width:2px;height:28px;background:#3ee6ff40}
 .team{display:flex;flex-direction:column;gap:10px;align-items:center;padding-top:12px;border-top:1px dashed #2a3a66;width:100%}
-.team .av{width:40px;height:40px}.team .nm{font-size:11px;font-weight:500}
+.team .av{width:64px;height:64px}.team .nm{font-size:11px;font-weight:500}
 .team .node{gap:3px}
 .badge{display:grid;place-items:center;font-weight:800;color:#cfd8f5;letter-spacing:.02em;background:linear-gradient(135deg,#1b2650,#2b1b55)}
 .storylink{font:600 11px ui-monospace,monospace;letter-spacing:.06em;color:var(--c1);text-decoration:none}.storylink:hover{text-decoration:underline}.card .storylink{font-size:12.5px;text-align:center}
@@ -127,7 +131,10 @@ h2{font-size:clamp(30px,4vw,50px);line-height:1.08;letter-spacing:-.03em;margin:
 .card{border:1px solid var(--line);border-radius:var(--r);padding:20px;background:var(--card);display:flex;flex-direction:column;gap:12px;transition:transform .25s,border-color .25s,box-shadow .25s}
 .card:hover{transform:translateY(-4px);border-color:#3ee6ff80;box-shadow:0 14px 40px #3ee6ff1c}
 .card .top{display:flex;gap:14px;align-items:center}
-.card .av{width:56px;height:56px;border-color:var(--c1)}
+.card .av{width:72px;height:72px;border-color:var(--c1)}
+.crewgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:28px}
+.crewgrid .card .av{width:96px;height:96px}
+.crewgrid .role{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card h4{margin:0;font-size:18px;line-height:1.2}.card .role{color:var(--mu);font-size:13px}
 .card .disc{font-size:12px;color:var(--c3)}
 .card .row{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}.card .row .btn{flex:1;justify-content:center;white-space:nowrap}
@@ -140,10 +147,10 @@ h2{font-size:clamp(30px,4vw,50px);line-height:1.08;letter-spacing:-.03em;margin:
 .final .faces img{width:54px;height:54px;border-radius:50%;border:2px solid var(--bg);margin-left:-12px;box-shadow:0 0 0 1px #3ee6ff55}
 footer{border-top:1px solid #ffffff12;padding:30px 0;color:var(--mu);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media (max-width:980px){.hero .wrap{grid-template-columns:1fr}.orbit{max-width:340px}.stats{grid-template-columns:repeat(2,1fr)}.story,.vals{grid-template-columns:1fr}.day{grid-template-columns:1fr}
+@media (max-width:980px){.stats{grid-template-columns:repeat(2,1fr)}.story,.vals{grid-template-columns:1fr}.day{grid-template-columns:1fr}
  .directs{grid-template-columns:repeat(4,1fr);row-gap:30px;border-top:0}.directs>.col:before{display:none}.trunk{display:none}nav .links{display:none}}
-@media (max-width:560px){.wrap{padding:0 18px}section{padding:80px 0}.directs{grid-template-columns:repeat(2,1fr)}.hero{padding-top:96px}.stat .n{font-size:36px}.orbit{max-width:280px}nav .btn{display:none}.lane{min-height:0}}
-@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.bots .task{opacity:1;transform:none}}
+@media (max-width:560px){.wrap{padding:0 18px}section{padding:80px 0}.directs{grid-template-columns:repeat(2,1fr)}.hero{padding-top:76px}.stat .n{font-size:36px}nav .btn{display:none}.lane{min-height:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.bots .task{opacity:1;transform:none}}
 
 /* assembly line */
 .line{position:relative;margin-top:40px;height:330px;border-block:1px solid var(--line);background:linear-gradient(180deg,#070b18,#0b1226 60%,#070b18);overflow:hidden}
@@ -182,14 +189,31 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Primary"><div class="wrap">
- <a class="brand" href="#top"><img src="assets/hank-s-chief-of-staff.webp" alt="" width="32" height="32">AI Bot Templates</a>
+ <a class="brand" href="#top"><img src="assets/chief-of-staff.webp" alt="" width="32" height="32">AI Bot Templates</a>
  <div class="links"><a href="#story">The story</a><a href="#crew">The crew</a><a href="#day">Your day</a><a href="#templates">Templates</a><a href="crew-log/">Crew Log</a></div>
  <a class="btn p sm" href="#templates">Get the templates</a>
 </div></nav>
 
 <header class="hero" id="top">
  <canvas id="net" aria-hidden="true"></canvas>
+ <!-- Homepage hero. Wide screens use crew-hero-hank-cos-2560.webp; 2000, 1280 and 800-mobile cover smaller screens. -->
+ <picture class="hero-shot">
+ <source media="(max-width: 800px)" srcset="assets/hero/crew-hero-hank-cos-800-mobile.webp" type="image/webp">
+ <source media="(max-width: 1280px)" srcset="assets/hero/crew-hero-hank-cos-1280.webp" type="image/webp">
+ <source media="(max-width: 2000px)" srcset="assets/hero/crew-hero-hank-cos-2000.webp" type="image/webp">
+ <img src="assets/hero/crew-hero-hank-cos-2560.webp" alt="Hank standing with the Chief of Staff and the Grok Bot crew around a table" width="2560" height="1440" fetchpriority="high" decoding="async">
+</picture>
  <div class="wrap">
+  <div class="hero-copy">
+   <span class="eyebrow"><span class="dot"></span>New bot every Tuesday.</span>
+   <h1>One person.<br><span class="grad">A full executive team</span><br>of AI bots.</h1>
+   <p class="lead">I built a crew of bots in Grok Bot: a <b>Chief of Staff</b> who coordinates direct reports, and each report runs its own team. <b>Now it's yours, free</b>, one template at a time, in org-chart order.</p>
+   <div class="ctas">
+    <a class="btn p" href="#templates">Get the templates →</a>
+    <a class="btn g" href="https://x.com/hjackson2" rel="noopener">Follow @hjackson2 on X</a><a class="btn g yt-channel" data-live="1" href="https://www.youtube.com/@AIBotTemplates" rel="noopener"><svg width="18" height="13" viewBox="0 0 24 17" aria-hidden="true" style="vertical-align:-2px"><rect width="24" height="17" rx="4" fill="#ff0033"/><path d="M9.5 4.5v8l6.5-4z" fill="#fff"/></svg> YouTube</a>
+   </div>
+   <p class="tag"><span>&gt;</span> Free AI bot templates. A new one every week.</p>
+  </div>
   <!--
     LATEST EPISODE — update this object each week. Nothing else on the page needs to change.
     episode   Number in "Episode N is out now" and "Watch Episode N"
@@ -229,27 +253,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       '</div>';
   })();
   </script>
-  <div>
-   <span class="eyebrow"><span class="dot"></span>New bot every Tuesday.</span>
-   <h1>One person.<br><span class="grad">A full executive team</span><br>of AI bots.</h1>
-   <p class="lead">I built a crew of bots in Grok Bot: a <b>Chief of Staff</b> who coordinates direct reports, and each report runs its own team. <b>Now it's yours, free</b>, one template at a time, in org-chart order.</p>
-   <div class="ctas">
-    <a class="btn p" href="#templates">Get the templates →</a>
-    <a class="btn g" href="https://x.com/hjackson2" rel="noopener">Follow @hjackson2 on X</a><a class="btn g yt-channel" data-live="1" href="https://www.youtube.com/@AIBotTemplates" rel="noopener"><svg width="18" height="13" viewBox="0 0 24 17" aria-hidden="true" style="vertical-align:-2px"><rect width="24" height="17" rx="4" fill="#ff0033"/><path d="M9.5 4.5v8l6.5-4z" fill="#fff"/></svg> YouTube</a>
-   </div>
-   <p class="tag"><span>&gt;</span> Free AI bot templates. A new one every week.</p>
-  </div>
-  <div class="orbit" id="orbit" aria-label="The Chief of Staff surrounded by its direct reports" role="img">
-   <div class="ring"></div><div class="ring r2"></div>
-   <div class="core"><img src="assets/hank-s-chief-of-staff.webp" alt=""></div>
-  </div>
  </div>
 </header>
 
 <main id="main">
 <div class="wrap">
  <div class="stats" aria-label="Facts">
-  <div class="stat"><div class="n" data-count="9">0</div><div class="l">templates released so far</div></div>
+  <div class="stat"><div class="n" data-count="19">0</div><div class="l">templates released so far</div></div>
   <div class="stat"><div class="n">$<span data-count="0">0</span></div><div class="l">price, every template is free</div></div>
   <div class="stat"><div class="n"><span data-count="1">0</span>/wk</div><div class="l">new template each week</div></div>
   <div class="stat"><div class="n" data-count="0" id="crewCount">0</div><div class="l">bots in the crew on this chart</div></div>
@@ -261,10 +271,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  <h2>I didn't want another chatbot.<br>I wanted a <span class="grad">team.</span></h2>
  <p class="sub">So I organized my bots like a company. Ask one bot for everything and you get one generalist. Give each bot a job, a boss and a lane, and they start to work like staff.</p></div>
  <div class="story">
-  <div class="chap reveal"><div class="num">01 · DELEGATE</div><h3>A Chief of Staff on top</h3><p>One point of contact. You say what you need; the Chief of Staff routes it to the right direct report and follows up.</p></div>
-  <div class="chap reveal"><div class="num">02 · SPECIALIZE</div><h3>Executives own a lane</h3><p>Entrepreneur, Health Coach, CAO, Concierge, Sports Agent, CTO, CFO, Legal Advisor. Each one knows its area and stays in it.</p></div>
-  <div class="chap reveal"><div class="num">03 · SCALE</div><h3>Every lane runs a team</h3><p>Reports have their own specialists: a Chef under Health, a Travel Agent under the CAO, a Stockbroker under the Entrepreneur.</p></div>
+  <div class="chap reveal"><img class="av" src="assets/chief-of-staff.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><div class="num">01 · DELEGATE</div><h3>A Chief of Staff on top</h3><p>One point of contact. You say what you need; the Chief of Staff routes it to the right direct report and follows up.</p></div>
+  <div class="chap reveal"><img class="av" src="assets/chief-technology-officer.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><div class="num">02 · SPECIALIZE</div><h3>Executives own a lane</h3><p>Entrepreneur, Health Coach, CAO, Concierge, Sports Agent, CTO, CFO, Legal Advisor. Each one knows its area and stays in it.</p></div>
+  <div class="chap reveal"><img class="av" src="assets/chef.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><div class="num">03 · SCALE</div><h3>Every lane runs a team</h3><p>Reports have their own specialists: a Chef under Health, a Travel Agent under the CAO, a Stockbroker under the Entrepreneur.</p></div>
  </div>
+</div></section>
+
+<section id="roster" style="padding-top:40px;padding-bottom:10px"><div class="wrap">
+ <div class="reveal"><div class="kicker">The released crew</div>
+ <h2>Faces, jobs, and <span class="grad">free templates.</span></h2>
+ <p class="sub">Every bot already released. Add the template to your own Grok Bot, or read its story.</p></div>
+ <div class="crewgrid reveal" id="crewgrid"></div>
 </div></section>
 
 <section id="crew" style="padding-top:20px"><div class="wrap">
@@ -294,10 +311,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  <p class="sub">Your to-dos ride the line past each bot station and come out handled. (An animation of the idea, not a measurement.)</p></div>
  <div class="line" role="img" aria-label="Animated assembly line: task cards for scheduling, research, drafting and budgeting pass bot stations and come out marked done">
   <div class="stations">
-   <div class="stn"><img class="av" src="assets/hank-s-chief-of-staff.webp" alt=""><b>Chief of Staff</b><small>routes</small><div class="beam"></div></div>
-   <div class="stn"><img class="av" src="assets/chief-administrative-officer.webp" alt=""><b>CAO</b><small>schedules</small><div class="beam"></div></div>
-   <div class="stn"><img class="av" src="assets/chief-technology-officer.webp" alt=""><b>CTO</b><small>researches</small><div class="beam"></div></div>
-   <div class="stn"><img class="av" src="assets/chief-financial-officer.webp" alt=""><b>CFO</b><small>tracks</small><div class="beam"></div></div>
+   <div class="stn"><img class="av" src="assets/chief-of-staff.webp" alt="" loading="lazy" decoding="async"><b>Chief of Staff</b><small>routes</small><div class="beam"></div></div>
+   <div class="stn"><img class="av" src="assets/chief-administrative-officer.webp" alt="" loading="lazy" decoding="async"><b>CAO</b><small>schedules</small><div class="beam"></div></div>
+   <div class="stn"><img class="av" src="assets/chief-technology-officer.webp" alt="" loading="lazy" decoding="async"><b>CTO</b><small>researches</small><div class="beam"></div></div>
+   <div class="stn"><img class="av" src="assets/chief-financial-officer.webp" alt="" loading="lazy" decoding="async"><b>CFO</b><small>tracks</small><div class="beam"></div></div>
   </div>
   <div class="tasks">
    <span class="tk" style="animation-delay:0s">Schedule meeting</span>
@@ -331,7 +348,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  <p class="note">*Not financial advice. Not legal advice. You make the calls.</p>
 </div></section>
 
-<section id="crewlog" style="padding:20px 0 10px"><div class="wrap reveal"><div style="border:1px solid #1d2a4a;border-radius:18px;padding:28px;background:linear-gradient(160deg,#0e1530,#070a16);display:flex;gap:24px;align-items:center;flex-wrap:wrap;justify-content:space-between"><div style="max-width:680px"><div class="kicker">New video series · Thursdays</div><h2 style="font-size:clamp(26px,3.4vw,40px);margin:8px 0 8px">Build Bots Better: <span class="grad">The Crew Log</span></h2><p class="sub" style="margin:0">How to build a bot crew in Grok Bot that actually works. One true story and one lesson per episode, told by the crew.</p></div><div class="ctas"><a class="btn p" href="crew-log/">Watch the Crew Log →</a></div></div></div></section>
+<section id="crewlog" style="padding:20px 0 10px"><div class="wrap reveal"><div style="border:1px solid #1d2a4a;border-radius:18px;padding:28px;background:linear-gradient(160deg,#0e1530,#070a16);display:flex;gap:24px;align-items:center;flex-wrap:wrap;justify-content:space-between"><div style="max-width:680px"><div class="kicker">New video series · Thursdays</div><h2 style="font-size:clamp(26px,3.4vw,40px);margin:8px 0 8px">Build Bots Better: <span class="grad">The Crew Log</span></h2><p class="sub" style="margin:0">How to build a bot crew in Grok Bot that actually works. One true story and one lesson per episode, told by the crew.</p>
+<div class="crewmini" aria-hidden="true"><img src="assets/chief-of-staff.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><img src="assets/chief-technology-officer.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><img src="assets/concierge.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><img src="assets/chef.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><img src="assets/sports-scout.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><img src="assets/stockbroker.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></div></div><div class="ctas"><a class="btn p" href="crew-log/">Watch the Crew Log →</a></div></div></div></section>
 
 <section id="templates" style="padding-top:20px"><div class="wrap">
  <div class="reveal"><div class="kicker">The templates</div>
@@ -342,6 +360,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <section id="news" style="padding-top:20px"><div class="wrap"><div class="kick kicker">AI bot news</div><h2>What other builders <span class='grad'>are shipping.</span></h2><p class="sub lead">The freshest picks from AI blogs, newsletters and YouTube, AI-checked for relevance. Every item credits its source and links to the original. <span id="cm-news-upd"></span></p><div id="cm-news" class="cm-news" data-src="news.json"><p class="cm-empty">Loading…</p></div></div></section>
 <section id="suggest" style="padding-top:10px"><div class="wrap"><div class="cm-box"><h3>Suggest a bot</h3><p class="cm-sub">Which bot should join the crew next? Ideas shape the weekly drop list.</p><form data-cm="suggestion"><label class="cm-hp" aria-hidden="true">Leave blank<input name="website" tabindex="-1" autocomplete="off"></label><input name="idea" required maxlength="120" placeholder="Bot idea, e.g. &quot;Garden planner&quot;"><textarea name="message" maxlength="2000" placeholder="What should it do? (optional)"></textarea><div class="cm-row"><input name="name" maxlength="80" placeholder="Name (optional)"><input name="email" type="email" maxlength="120" placeholder="Email (optional)"></div><button type="submit">Send suggestion</button><div class="cm-msg" role="status"></div></form></div></div></section>
+<section id="owner" style="padding-top:10px"><div class="wrap reveal"><div class="owner">
+ <img src="assets/hank.webp" alt="Hank" width="160" height="160" loading="lazy" decoding="async">
+ <div><div class="kicker">The owner</div><h2>Hank</h2><p class="sub" style="margin:0">The human who runs the crew.</p>
+ <div class="ctas"><a class="btn p" href="https://x.com/hjackson2" rel="noopener">Hank on X</a><a class="btn g" href="crew-log/">The Crew Log</a></div></div>
+</div></div></section>
 <section class="final"><div class="wrap reveal">
  <div class="faces" id="faces"></div>
  <h2>Build your own <span class="grad">executive team.</span></h2>
@@ -349,12 +372,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  <div class="ctas" style="justify-content:center"><a class="btn p" href="https://x.com/hjackson2" rel="noopener">Follow @hjackson2 on X</a><a class="btn g" href="https://x.ai/bot/npnG9DhKdJOlD1nmzJxXK" rel="noopener">Start with the Chief of Staff</a></div>
 </div></section>
 </main>
-<footer><div class="wrap"><span>© 2026 AI Bot Templates · Built by Hank Jackson using Grok Bot</span><span>Templates are free. CFO, Legal Advisor and Stockbroker are not financial, legal or investment advice.</span><p style="font-size:12px;color:var(--mu);margin:10px 0 0;flex-basis:100%">AI Bot Templates is an independent fan project by Hank Jackson. Not affiliated with, sponsored or endorsed by xAI. Grok and Grok Bot are trademarks of their owner and are used here only to describe what these templates work with.</p></div></footer>
+<footer><div class="wrap"><span>© 2026 AI Bot Templates · Built by Hank Jackson using Grok Bot · Made with AI tools</span><span>Templates are free. CFO, Legal Advisor and Stockbroker are not financial, legal or investment advice.</span><p style="font-size:12px;color:var(--mu);margin:10px 0 0;flex-basis:100%">AI Bot Templates is an independent fan project by Hank Jackson. Not affiliated with, sponsored or endorsed by xAI. Grok and Grok Bot are trademarks of their owner and are used here only to describe what these templates work with.</p></div></footer>
 
 <script>
 const A=n=>'assets/'+n+'.webp';
 const BOTS=[
- {d:'Tue Oct 6',n:'Chief of Staff',r:'Coordinates every direct report',a:'hank-s-chief-of-staff',u:'npnG9DhKdJOlD1nmzJxXK',p:'2107507339352035452'},
+ {d:'Tue Oct 6',n:'Chief of Staff',r:'Coordinates every direct report',a:'chief-of-staff',u:'npnG9DhKdJOlD1nmzJxXK',p:'2107507339352035452'},
  {d:'Wed Oct 7',n:'Entrepreneur',r:'Ventures and side projects',a:'entrepreneur',u:'scvcDPnSH2_sj3pH6ONCR',p:'2107967069543075893'},
  {d:'Wed Oct 7',n:'Health Coach',r:'Nutrition, fitness and habits',a:'health-coach',u:'YT5ogjDNfbE9AW4OhfEo1',p:'2107967216075313326'},
  {d:'Wed Oct 7',n:'Chief Administrative Officer',r:'Household, travel and admin',a:'chief-administrative-officer',u:'sqJpRQBtQTdPJ-L1C8-7k',p:'2107967334606385469'},
@@ -362,12 +385,12 @@ const BOTS=[
  {d:'Tue Oct 13',n:'Sports Agent',r:'Leagues, teams and sports news',a:'sports-agent',u:'hSGXBCV0eXwK8MLRdW9bq',p:'2110192325079011615'},
  {d:'Tue Oct 13',n:'CTO',r:'Tech research and explainers',a:'chief-technology-officer',u:'3VoxlbXnYC74FDZN1GVmz',p:'2110192638125039832'},
  {d:'Tue Oct 13',n:'CFO',r:'Budgets, bills and cash flow',a:'chief-financial-officer',u:'WV324ip4rhNCbkRyhEmdH',p:'2110192926928015452',x:'Not financial advice'},
- {d:'Tue Oct 13',n:'Legal Advisor',r:'Plain-language legal research',a:null,u:'_YVGSK3nmzT_-mYpCB-6e',p:'2110193583756062836',x:'Not legal advice'},
+ {d:'Tue Oct 13',n:'Legal Advisor',r:'Plain-language legal research',a:'legal-advisor',u:'_YVGSK3nmzT_-mYpCB-6e',p:'2110193583756062836',x:'Not legal advice'},
  {d:'Tue Oct 27',n:'APA League Manager',r:'APA 8-ball league coach',a:'apa-league-manager',u:'WkF4p8ua77SFiFGUlmeST',p:'2115114176121037177'},
- {d:'Tue Oct 27',n:'Side Hustle Builder',r:'Turns one idea into a running side venture',a:null,u:'V-ddYBdTCYNFbaEEZEFh5',p:'2114708880504524914',x:'Not financial advice'},
- {d:'Tue Oct 27',n:'Fantasy Football Manager',r:'Runs your weekly fantasy routine',a:null,u:'uoiE_88vRqI87wjEMg4Gh',p:'2115148347241816467'},
+ {d:'Tue Oct 27',n:'Side Hustle Builder',r:'Turns one idea into a running side venture',a:'side-hustle-builder',u:'V-ddYBdTCYNFbaEEZEFh5',p:'2114708880504524914',x:'Not financial advice'},
+ {d:'Tue Oct 27',n:'Fantasy Football Manager',r:'Runs your weekly fantasy routine',a:'fantasy-football-manager',u:'uoiE_88vRqI87wjEMg4Gh',p:'2115148347241816467'},
  {d:'Tue Nov 3',n:'Sports Scout',r:'A daily sports-digest scout for any fan: picks a few genuinely interesting items on your teams and sports, and quietly watches your main team for breaking news.',a:'sports-scout',u:'u48XxowMdnReL-jw1xMIs',p:'2117794627902210342'},
- {d:'Tue Nov 3',n:'Family App Builder',r:'Build your family\'s own chores app, privately',a:null,tu:'https://x.ai/bot/ZAikMECAs4YnTeFJ-1Nyl',xu:'https://x.com/hjackson2/status/2117626452602466516',x:'Not legal advice'},
+ {d:'Tue Nov 3',n:'Family App Builder',r:'Build your family\'s own chores app, privately',a:'family-app-builder',tu:'https://x.ai/bot/ZAikMECAs4YnTeFJ-1Nyl',xu:'https://x.com/hjackson2/status/2117626452602466516',x:'Not legal advice'},
  {d:'Tue Nov 10',n:'Stockbroker',r:'Market research with a clear next step',a:'stockbroker',tu:'https://x.ai/bot/IeJQOfdKhFvaiGy1-sLaF',xu:'https://x.com/hjackson2/status/2120870988229259765',x:'Not investment advice'},
  {d:'Tue Nov 10',n:'Workout',r:'A practical workout coach that builds training plans around the equipment you have, tracks your sets and cardio, and suggests when to add or hold weight. Not medical advice.',a:'workout',u:'1IvxISrOUfo1hmmYZuFCn',p:'2120215882114732309'},
  {d:'Tue Nov 17',n:'Chef',r:'A home meals lead for your household: menus, recipes, grocery lists, rough macros from meal photos, and a weekly takeout night with a group vote. It never pays or places an order without your OK.',a:'chef',u:'cop4ddiuxN5gMggboWHM4',p:'2122812833347801214'},
@@ -377,20 +400,20 @@ const BOTS=[
 const LIVE=new Set(BOTS.map(b=>b.n));
 const SLUG={'Chief of Staff':'chief-of-staff','Entrepreneur':'entrepreneur','Health Coach':'health-coach','Chief Administrative Officer':'chief-administrative-officer','Concierge':'concierge','Sports Agent':'sports-agent','CTO':'chief-technology-officer','CFO':'chief-financial-officer','Legal Advisor':'legal-advisor','APA League Manager':'apa-league-manager','Side Hustle Builder':'side-hustle-builder','Fantasy Football Manager':'fantasy-football-manager','Sports Scout':'sports-scout','Family App Builder':'family-app-builder','Stockbroker':'stockbroker','Workout':'workout','Chef':'chef','Travel Agent':'travel-agent','The Morning Newspaper':'the-morning-newspaper'};
 const ORG=[
- {n:'Entrepreneur',a:'entrepreneur',t:[['Side Hustle Builder',null],['Stockbroker','stockbroker']]},
+ {n:'Entrepreneur',a:'entrepreneur',t:[['Side Hustle Builder','side-hustle-builder'],['Stockbroker','stockbroker'],['Family App Builder','family-app-builder']]},
  {n:'Health Coach',a:'health-coach',t:[['Chef','chef'],['Takeout Ordering','takeout-ordering'],['Whole Foods Shopper','whole-foods-shopper'],['Workout','workout']]},
- {n:'Chief Administrative Officer',s:'CAO',a:'chief-administrative-officer',t:[['Household','household'],['Photos Bot','photos-bot'],['Real Estate Research','real-estate-research'],['Travel Agent','travel-agent'],['The Morning Newspaper','the-morning-newspaper'],['Spam Purge','spam-purge']]},
+ {n:'Chief Administrative Officer',s:'CAO',a:'chief-administrative-officer',t:[['Household','household'],['Photos Bot','photos-bot'],['Travel Agent','travel-agent'],['The Morning Newspaper','the-morning-newspaper'],['Spam Purge','spam-purge']]},
  {n:'Concierge',a:'concierge',t:[]},
- {n:'Sports Agent',a:'sports-agent',t:[['Sports Scout','sports-scout'],['APA League Manager','apa-league-manager'],['Fantasy Football Manager',null]]},
- {n:'CTO',a:'chief-technology-officer',t:[['Technology Researcher','technology-researcher'],['Family App Builder',null]]},
+ {n:'Sports Agent',a:'sports-agent',t:[['Sports Scout','sports-scout'],['APA League Manager','apa-league-manager'],['Fantasy Football Manager','fantasy-football-manager']]},
+ {n:'CTO',a:'chief-technology-officer',t:[['Technology Researcher','technology-researcher']]},
  {n:'CFO',a:'chief-financial-officer',t:[]},
- {n:'Legal Advisor',a:null,t:[]}
+ {n:'Legal Advisor',a:'legal-advisor',t:[]}
 ];
 const initials=s=>s.split(/\s+/).filter(w=>/^[A-Z]/.test(w)).map(w=>w[0]).join('').slice(0,3);
-function av(a,name,cls='av'){return a?`<img class="${cls}" src="${A(a)}" alt="" loading="lazy" width="64" height="64">`:`<span class="${cls} badge" aria-hidden="true">${initials(name)}</span>`}
+function av(a,name,cls='av'){return a?`<img class="${cls}" src="${A(a)}" alt="" loading="eager" decoding="async" width="96" height="96">`:''}
 function node(name,a,label){const st=LIVE.has(name)?'live':false?'next':'dim';const t={live:'Free now',next:'Tue Oct 27',dim:'Coming'}[st];
  return `<div class="node ${st}" title="${name}">${av(a,name)}<div class="nm">${label||name}</div><div class="st">${t}</div>${st==='live'&&SLUG[name]?`<a class="storylink" href="bots/${SLUG[name]}/" aria-label="Read the ${name} story">Read its story</a>`:''}</div>`}
-let count=1,h=`<div class="cos">${node('Chief of Staff','hank-s-chief-of-staff')}</div><div class="trunk"></div><div class="directs">`;
+let count=1,h=`<div class="cos">${node('Chief of Staff','chief-of-staff')}</div><div class="trunk"></div><div class="directs">`;
 ORG.forEach(o=>{count+=1+o.t.length;h+=`<div class="col">${node(o.n,o.a,o.s)}${o.t.length?`<div class="team">${o.t.map(([n,a])=>node(n,a)).join('')}</div>`:''}</div>`});
 document.getElementById('orgtree').innerHTML=h+'</div>';
 document.getElementById('crewCount').dataset.count=count;
@@ -399,11 +422,10 @@ const groups={};BOTS.forEach(b=>(groups[b.d]=groups[b.d]||[]).push(b));
 let dh='';for(const d in groups){dh+=`<div class="drop reveal"><h3>${d}</h3><div class="cards">${groups[d].map(b=>`<article class="card"><div class="top">${av(b.a,b.n)}<div><h4>${b.n}</h4><div class="role">${b.r}</div></div></div><span class="pill">Released · free</span>${b.x?`<span class="disc">${b.x}</span>`:''}<div class="row"><a class="btn p sm" href="${b.tu||'https://x.ai/bot/'+b.u}" rel="noopener" aria-label="Get the ${b.n} template">Get the template</a>${(b.xu||b.p)?`<a class="btn g sm" href="${b.xu||('https://x.com/hjackson2/status/'+b.p)}" rel="noopener" aria-label="${b.n} X launch post">X launch post</a>`:''}</div><a class="storylink" href="bots/${SLUG[b.n]}/" aria-label="Read the ${b.n} story">Read its story →</a></article>`).join('')}</div></div>`}
 dh+=`<div class="drop reveal"><h3>Next · every Tuesday</h3><div class="cards"><article class="card" style="border-style:dashed;justify-content:center"><h4>New bot every Tuesday.</h4><div class="role">Working through each team in org-chart order.</div><div class="row"><a class="btn g sm" href="https://x.com/hjackson2" rel="noopener">Follow on X for the drop</a></div></article></div></div>`;
 document.getElementById('drops').innerHTML=dh;
+document.getElementById('crewgrid').innerHTML=BOTS.map(b=>`<article class="card"><div class="top">${av(b.a,b.n)}<div><h4>${b.n}</h4><div class="role">${b.r}</div></div></div><div class="row"><a class="btn p sm" href="${b.tu||'https://x.ai/bot/'+b.u}" rel="noopener" aria-label="Get the ${b.n} template">Get the template</a><a class="btn g sm" href="bots/${SLUG[b.n]}/" aria-label="Read the ${b.n} story">Read its story</a></div></article>`).join('');
 // faces
-const allA=['hank-s-chief-of-staff',...ORG.flatMap(o=>[o.a,...o.t.map(t=>t[1])])].filter(Boolean);
-document.getElementById('faces').innerHTML=allA.map(a=>`<img src="${A(a)}" alt="" loading="lazy" width="54" height="54">`).join('');
-// orbit
-const orb=document.getElementById('orbit');ORG.forEach((o,i)=>{const s=document.createElement('div');s.className='sat';s.style.setProperty('--a',(i*45)+'deg');s.style.setProperty('--d',(i%2?'205%':'270%'));s.innerHTML=av(o.a,o.n,'av');orb.appendChild(s)});
+const allA=['chief-of-staff',...ORG.flatMap(o=>[o.a,...o.t.map(t=>t[1])])].filter(Boolean);
+document.getElementById('faces').innerHTML=allA.map(a=>`<img src="${A(a)}" alt="" loading="eager" decoding="async" width="54" height="54">`).join('');
 // day demo
 const TASKS=[['Book the dentist and confirm Friday','Chief Administrative Officer','chief-administrative-officer'],['Research home EV chargers','CTO','chief-technology-officer'],['Plan this week\'s dinners','Health Coach','health-coach'],['Review bills due this month','CFO','chief-financial-officer'],['Draft a pitch for a side project','Entrepreneur','entrepreneur'],['Catch up on league standings','Sports Agent','sports-agent']];
 const yl=document.getElementById('youList'),bl=document.getElementById('botList');
