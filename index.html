@@ -150,7 +150,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media (max-width:980px){.stats{grid-template-columns:repeat(2,1fr)}.story,.vals{grid-template-columns:1fr}.day{grid-template-columns:1fr}
  .directs{grid-template-columns:repeat(4,1fr);row-gap:30px;border-top:0}.directs>.col:before{display:none}.trunk{display:none}nav .links{display:none}}
 @media (max-width:560px){.wrap{padding:0 18px}section{padding:80px 0}.directs{grid-template-columns:repeat(2,1fr)}.hero{padding-top:76px}.stat .n{font-size:36px}nav .btn{display:none}.lane{min-height:0}}
-@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.bots .task{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.bots .task{opacity:1;transform:none}}
 
 /* assembly line */
 .line{position:relative;margin-top:40px;height:330px;border-block:1px solid var(--line);background:linear-gradient(180deg,#070b18,#0b1226 60%,#070b18);overflow:hidden}
@@ -410,7 +410,7 @@ const ORG=[
  {n:'Legal Advisor',a:'legal-advisor',t:[]}
 ];
 const initials=s=>s.split(/\s+/).filter(w=>/^[A-Z]/.test(w)).map(w=>w[0]).join('').slice(0,3);
-function av(a,name,cls='av'){return a?`<img class="${cls}" src="${A(a)}" alt="" loading="lazy" decoding="async" width="96" height="96">`:''}
+function av(a,name,cls='av'){return a?`<img class="${cls}" src="${A(a)}" alt="" loading="eager" decoding="async" width="96" height="96">`:''}
 function node(name,a,label){const st=LIVE.has(name)?'live':false?'next':'dim';const t={live:'Free now',next:'Tue Oct 27',dim:'Coming'}[st];
  return `<div class="node ${st}" title="${name}">${av(a,name)}<div class="nm">${label||name}</div><div class="st">${t}</div>${st==='live'&&SLUG[name]?`<a class="storylink" href="bots/${SLUG[name]}/" aria-label="Read the ${name} story">Read its story</a>`:''}</div>`}
 let count=1,h=`<div class="cos">${node('Chief of Staff','chief-of-staff')}</div><div class="trunk"></div><div class="directs">`;
@@ -425,7 +425,7 @@ document.getElementById('drops').innerHTML=dh;
 document.getElementById('crewgrid').innerHTML=BOTS.map(b=>`<article class="card"><div class="top">${av(b.a,b.n)}<div><h4>${b.n}</h4><div class="role">${b.r}</div></div></div><div class="row"><a class="btn p sm" href="${b.tu||'https://x.ai/bot/'+b.u}" rel="noopener" aria-label="Get the ${b.n} template">Get the template</a><a class="btn g sm" href="bots/${SLUG[b.n]}/" aria-label="Read the ${b.n} story">Read its story</a></div></article>`).join('');
 // faces
 const allA=['chief-of-staff',...ORG.flatMap(o=>[o.a,...o.t.map(t=>t[1])])].filter(Boolean);
-document.getElementById('faces').innerHTML=allA.map(a=>`<img src="${A(a)}" alt="" loading="lazy" width="54" height="54">`).join('');
+document.getElementById('faces').innerHTML=allA.map(a=>`<img src="${A(a)}" alt="" loading="eager" decoding="async" width="54" height="54">`).join('');
 // day demo
 const TASKS=[['Book the dentist and confirm Friday','Chief Administrative Officer','chief-administrative-officer'],['Research home EV chargers','CTO','chief-technology-officer'],['Plan this week\'s dinners','Health Coach','health-coach'],['Review bills due this month','CFO','chief-financial-officer'],['Draft a pitch for a side project','Entrepreneur','entrepreneur'],['Catch up on league standings','Sports Agent','sports-agent']];
 const yl=document.getElementById('youList'),bl=document.getElementById('botList');
