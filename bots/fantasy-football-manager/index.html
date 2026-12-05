@@ -7,7 +7,9 @@
 <meta name="description" content="The story of the Fantasy Football Manager bot: why it exists, its purpose and top skills. A free template that runs your weekly fantasy football routine and never moves without your OK.">
 <meta name="theme-color" content="#05070f">
 <link rel="canonical" href="https://aibottemplates.com/bots/fantasy-football-manager/">
-<link rel="icon" href="../../assets/hank-s-chief-of-staff.webp">
+<link rel="icon" href="../../assets/chief-of-staff.webp" type="image/webp">
+<link rel="icon" href="../../assets/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
 <style>
 :root{--bg:#05070f;--bg2:#0a0f1f;--card:#0e1428cc;--line:#1d2a4a;--tx:#e8ecf8;--mu:#93a0c2;--c1:#3ee6ff;--c2:#8b5cff;--c3:#ffcc4d;--ok:#3dffa8;--r:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -41,7 +43,7 @@ h2{font-size:clamp(30px,4vw,50px);line-height:1.08;letter-spacing:-.03em;margin:
 .node.live .av{border-color:var(--c1);box-shadow:0 0 0 4px #3ee6ff1f,0 0 26px #3ee6ff66}
 .node.next .av{border-color:var(--c3);box-shadow:0 0 0 4px #ffcc4d22,0 0 26px #ffcc4d66;animation:nextp 2.2s infinite}
 @keyframes nextp{50%{box-shadow:0 0 0 8px #ffcc4d10,0 0 36px #ffcc4d99}}
-.node.dim .av{filter:grayscale(1) brightness(.45);border-style:dashed}
+.node.dim .av{filter:grayscale(.2) brightness(.92);opacity:.78;border-style:dashed}
 .node .nm{font-size:13px;font-weight:650;line-height:1.2;max-width:110px}
 .node.dim .nm{color:#6b7799}
 .node .st{font:600 10px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
@@ -89,7 +91,7 @@ section{padding:70px 0}
 .teamg{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:26px}
 .tm{border:1px solid var(--line);border-radius:16px;padding:18px 12px;background:var(--card);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;text-decoration:none}
 .tm .av{width:64px;height:64px}.tm.live .av{border-color:var(--c1);box-shadow:0 0 0 4px #3ee6ff1f,0 0 22px #3ee6ff66}
-.tm.next .av{border-color:var(--c3);box-shadow:0 0 0 4px #ffcc4d22,0 0 22px #ffcc4d66}.tm.dim .av{filter:grayscale(1) brightness(.5);border-style:dashed}
+.tm.next .av{border-color:var(--c3);box-shadow:0 0 0 4px #ffcc4d22,0 0 22px #ffcc4d66}.tm.dim .av{filter:grayscale(.2) brightness(.92);opacity:.78;border-style:dashed}
 .tm b{font-size:14px}.tm .st{font:600 10px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
 .tm.next .st{color:var(--c3)}.tm.dim .st{color:#55607f}.tm.dim b{color:#8390b3}a.tm:hover{border-color:#3ee6ff80;transform:translateY(-3px)}a.tm{transition:transform .2s,border-color .2s}
 .empty{margin-top:22px;color:var(--mu);border:1px dashed var(--line);border-radius:16px;padding:22px}
@@ -106,12 +108,12 @@ section{padding:70px 0}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Primary"><div class="wrap">
- <a class="brand" href="../../"><img src="../../assets/hank-s-chief-of-staff.webp" alt="" width="32" height="32">AI Bot Templates</a>
+ <a class="brand" href="../../"><img src="../../assets/chief-of-staff.webp" alt="" width="32" height="32">AI Bot Templates</a>
  <div class="links"><a href="../../#story">The story</a><a href="../../#crew">The crew</a><a href="../../#day">Your day</a><a href="../../#templates">Templates</a></div>
  <a class="btn p sm" href="https://x.ai/bot/uoiE_88vRqI87wjEMg4Gh" rel="noopener">Get the template</a>
 </div></nav>
 <header class="bh"><div class="wrap">
- <div class="ring"><span class="av badge" aria-hidden="true">FFM</span></div>
+ <div class="ring"><img class="av" src="../../assets/fantasy-football-manager.webp" alt="Fantasy Football Manager" width="220" height="220"></div>
  <div>
   <div class="crumbs"><a href="../../#crew">The crew</a> / <a href="../sports-agent/">Sports Agent</a> / Fantasy Football Manager</div>
   <span class="eyebrow"><span class="dot"></span>Released Tue Oct 27 · Free template</span>
@@ -138,7 +140,7 @@ section{padding:70px 0}
 <section style="padding-top:10px"><div class="wrap">
  <div class="kicker">Its team</div><h2>Who it <span class="grad">works with.</span></h2>
  <p class="sub">Fantasy Football Manager reports to the Sports Agent and doesn't run a team of its own. It works alongside the others on the sports desk. Released bots glow and link to their stories. Dimmed bots are coming, one a week.</p>
- <div class="teamg"><a class="tm live" href="../sports-agent/"><img class="av" src="../../assets/sports-agent.webp" alt="" width="64" height="64"><b>Sports Agent</b><span class="st">Free now · its manager</span></a><a class="tm live" href="../sports-scout/"><img class="av" src="../../assets/sports-scout.webp" alt="" width="64" height="64"><b>Sports Scout</b><span class="st">Free now</span></a><a class="tm live" href="../apa-league-manager/"><img class="av" src="../../assets/apa-league-manager.webp" alt="" width="64" height="64"><b>APA League Manager</b><span class="st">Free now</span></a></div>
+ <div class="teamg"><a class="tm live" href="../sports-agent/"><img class="av" src="../../assets/sports-agent.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Sports Agent</b><span class="st">Free now · its manager</span></a><a class="tm live" href="../sports-scout/"><img class="av" src="../../assets/sports-scout.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Sports Scout</b><span class="st">Free now</span></a><a class="tm live" href="../apa-league-manager/"><img class="av" src="../../assets/apa-league-manager.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>APA League Manager</b><span class="st">Free now</span></a></div>
 </div></section>
 <section style="padding-top:10px"><div class="wrap">
  <div class="panel"><div class="kicker">Good to know</div><p style="margin-top:8px">Fantasy Football Manager is an assistant, not an official source. Always check your league's own rules, scoring and deadlines. It isn't affiliated with any fantasy platform.</p></div>
@@ -147,7 +149,7 @@ section{padding:70px 0}
  <div class="panel" style="text-align:center"><h2>Add the Fantasy Football Manager <span class="grad">to your crew.</span></h2><p class="sub" style="margin:0 auto 6px">Free. Open the template, watch the walkthrough, or read the X launch post.</p>
  <div class="ctas" style="justify-content:center"><a class="btn p" href="https://x.ai/bot/uoiE_88vRqI87wjEMg4Gh" rel="noopener">Get the template →</a><a class="btn g" href="https://youtu.be/__Tmsne_seA" rel="noopener"><svg width="18" height="13" viewBox="0 0 24 17" aria-hidden="true" style="vertical-align:-2px"><rect width="24" height="17" rx="4" fill="#ff0033"/><path d="M9.5 4.5v8l6.5-4z" fill="#fff"/></svg> Watch on YouTube</a><a class="btn g" href="https://x.com/hjackson2/status/2115148347241816467" rel="noopener">See the X launch post</a></div></div>
  <h2 style="font-size:22px;margin-top:50px">More of the crew, in release order</h2>
- <div class="pn"><a href="../apa-league-manager/"><img class="av" src="../../assets/apa-league-manager.webp" alt="" width="64" height="64"><div><small>← Previous drop</small><b>APA League Manager</b></div></a><a class="nx" href="../sports-agent/"><div><small>Its manager →</small><b>Sports Agent</b></div><img class="av" src="../../assets/sports-agent.webp" alt="" width="64" height="64"></a></div>
+ <div class="pn"><a href="../apa-league-manager/"><img class="av" src="../../assets/apa-league-manager.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><div><small>← Previous drop</small><b>APA League Manager</b></div></a><a class="nx" href="../sports-agent/"><div><small>Its manager →</small><b>Sports Agent</b></div><img class="av" src="../../assets/sports-agent.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></a></div>
 </div></section>
 </main>
 <section style="padding-top:10px"><div class="wrap"><div class="cm-box"><h3>Feedback on this bot</h3><p class="cm-sub">Tried it? Tell Hank what worked, what broke, or what you would add. Please don&#39;t include private info.</p><form data-cm="feedback"><label class="cm-hp" aria-hidden="true">Leave blank<input name="website" tabindex="-1" autocomplete="off"></label><input type="hidden" name="context" value="Fantasy Football Manager"><textarea name="message" required maxlength="2000" placeholder="Your feedback"></textarea><div class="cm-row"><input name="name" maxlength="80" placeholder="Name (optional)"><input name="email" type="email" maxlength="120" placeholder="Email (optional, only if you want a reply)"></div><button type="submit">Send feedback</button><div class="cm-msg" role="status"></div></form></div></div></section>

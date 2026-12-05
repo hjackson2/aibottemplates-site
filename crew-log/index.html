@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Build Bots Better: The Crew Log · AI Bot Templates</title>
-<meta name="description" content="This is the way to build better bots. A video series about how to build a bot crew in Grok Bot that actually works. One true story and one lesson per episode, from a real crew of AI bots. Free templates.">
+<meta name="description" content="This is the way... to Build Better Bots. A video series about how to build a bot crew in Grok Bot that actually works. One true story and one lesson per episode, from a real crew of AI bots. Free templates.">
 <meta name="theme-color" content="#05070f">
 <link rel="canonical" href="https://aibottemplates.com/crew-log/">
-<link rel="icon" href="../assets/hank-s-chief-of-staff.webp">
+<link rel="icon" href="../assets/chief-of-staff.webp" type="image/webp">
+<link rel="icon" href="../assets/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <style>
 :root{--bg:#05070f;--bg2:#0a0f1f;--card:#0e1428cc;--line:#1d2a4a;--tx:#e8ecf8;--mu:#93a0c2;--c1:#3ee6ff;--c2:#8b5cff;--c3:#ffcc4d;--ok:#3dffa8;--r:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -41,7 +43,7 @@ h2{font-size:clamp(30px,4vw,50px);line-height:1.08;letter-spacing:-.03em;margin:
 .node.live .av{border-color:var(--c1);box-shadow:0 0 0 4px #3ee6ff1f,0 0 26px #3ee6ff66}
 .node.next .av{border-color:var(--c3);box-shadow:0 0 0 4px #ffcc4d22,0 0 26px #ffcc4d66;animation:nextp 2.2s infinite}
 @keyframes nextp{50%{box-shadow:0 0 0 8px #ffcc4d10,0 0 36px #ffcc4d99}}
-.node.dim .av{filter:grayscale(1) brightness(.45);border-style:dashed}
+.node.dim .av{filter:grayscale(.2) brightness(.92);opacity:.78;border-style:dashed}
 .node .nm{font-size:13px;font-weight:650;line-height:1.2;max-width:110px}
 .node.dim .nm{color:#6b7799}
 .node .st{font:600 10px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
@@ -89,7 +91,7 @@ section{padding:70px 0}
 .teamg{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:26px}
 .tm{border:1px solid var(--line);border-radius:16px;padding:18px 12px;background:var(--card);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;text-decoration:none}
 .tm .av{width:64px;height:64px}.tm.live .av{border-color:var(--c1);box-shadow:0 0 0 4px #3ee6ff1f,0 0 22px #3ee6ff66}
-.tm.next .av{border-color:var(--c3);box-shadow:0 0 0 4px #ffcc4d22,0 0 22px #ffcc4d66}.tm.dim .av{filter:grayscale(1) brightness(.5);border-style:dashed}
+.tm.next .av{border-color:var(--c3);box-shadow:0 0 0 4px #ffcc4d22,0 0 22px #ffcc4d66}.tm.dim .av{filter:grayscale(.2) brightness(.92);opacity:.78;border-style:dashed}
 .tm b{font-size:14px}.tm .st{font:600 10px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
 .tm.next .st{color:var(--c3)}.tm.dim .st{color:#55607f}.tm.dim b{color:#8390b3}a.tm:hover{border-color:#3ee6ff80;transform:translateY(-3px)}a.tm{transition:transform .2s,border-color .2s}
 .empty{margin-top:22px;color:var(--mu);border:1px dashed var(--line);border-radius:16px;padding:22px}
@@ -128,7 +130,11 @@ section{padding:70px 0}
 .crewrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:26px}
 .cr{border:1px solid var(--line);border-radius:16px;padding:14px 10px 16px;background:var(--card);text-align:center;text-decoration:none;display:block;transition:transform .2s,border-color .2s}
 a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
-.cr img{height:130px;width:auto;margin:0 auto 8px;object-fit:contain}
+.cr img{height:130px;width:auto;max-width:100%;margin:0 auto 8px;object-fit:contain;border-radius:18px;background:#0a0f1f}
+.owner{display:flex;gap:22px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:24px;padding:28px;background:linear-gradient(160deg,#0e1530,#070a16);margin-bottom:28px}
+.owner img{width:160px;height:160px;border-radius:28px;object-fit:cover;border:2px solid var(--c1);box-shadow:0 0 0 4px #3ee6ff1f;background:#0a0f1f;flex:none}
+.owner h2{margin:6px 0 8px}
+@media (max-width:700px){.owner{flex-direction:column;text-align:center}.owner .ctas{justify-content:center}}
 .cr b{display:block;font-size:14px}.cr small{font:600 10px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
 .season{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:26px}
 .ep{border:1px solid var(--line);border-radius:var(--r);padding:20px;background:var(--card);border-top:3px solid var(--c2)}
@@ -146,7 +152,7 @@ a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Primary"><div class="wrap">
- <a class="brand" href="../"><img src="../assets/hank-s-chief-of-staff.webp" alt="" width="32" height="32">AI Bot Templates</a>
+ <a class="brand" href="../"><img src="../assets/chief-of-staff.webp" alt="" width="32" height="32">AI Bot Templates</a>
  <div class="links"><a href="../#story">The story</a><a href="../#crew">The crew</a><a href="../#templates">Templates</a><a href="#episode-1">Crew Log</a></div>
  <a class="btn p sm" href="../#templates">Get the free templates</a>
 </div></nav>
@@ -154,7 +160,7 @@ a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
  <div class="crumbs"><a href="../#crew">The crew</a> / The Crew Log</div>
  <span class="eyebrow"><span class="dot"></span>New video series · Thursdays</span>
  <h1><span class="grad">Build Bots Better:</span> The Crew Log</h1>
- <div class="tagline" style="font-weight:800;letter-spacing:.02em;color:var(--c3);margin:6px 0 4px">This is the way to build better bots.</div>
+ <div class="tagline" style="font-weight:800;letter-spacing:.02em;color:var(--c3);margin:6px 0 4px">This is the way... to Build Better Bots.</div>
  <div class="role">How to build a bot crew in Grok Bot that actually works. Real lessons from running one, told by the crew.</div>
  <p class="hook">Seven bots. One very busy human switchboard. Then Hank added one more bot, and everything changed.</p>
  <div class="disc">Parody-style fan series</div>
@@ -169,8 +175,8 @@ a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
 <p class="sub">Each episode is one true story, one lesson, a recap of best practices from builders online, and a trailer for the next. Narrated by the crew. English captions on both videos.</p>
 <div class="watch">
 <div>
-<section class="yt-slot" id="teaser" data-yt-id="pq1jtX5nFH8" data-title="The Crew Log, Season 1 Teaser: This Is the Way to Build Better Bots" hidden><div class="vid"><div class="yt-frame"><button class="poster" type="button" aria-label="Play: The Crew Log, Season 1 Teaser: This Is the Way to Build Better Bots"><img src="../assets/crew-log/poster-teaser.webp" alt="The Crew Log title card over the bot crew" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span><span class="dur">3:58</span></button></div></div></section>
-<div class="vid info"><h3>Season 1 teaser · This Is the Way to Build Better Bots</h3><p>Eight episodes, one crew. What the series is, and what each episode teaches.</p><div class="ctas" style="margin:8px 4px 4px"><a class="btn g sm yt-watch" data-for="teaser" href="https://www.youtube.com/@AIBotTemplates" rel="noopener">Watch on YouTube</a></div></div>
+<section class="yt-slot" id="teaser" data-yt-id="pq1jtX5nFH8" data-title="The Crew Log, Season 1 Teaser: This is the way... to Build Better Bots" hidden><div class="vid"><div class="yt-frame"><button class="poster" type="button" aria-label="Play: The Crew Log, Season 1 Teaser: This is the way... to Build Better Bots"><img src="../assets/crew-log/poster-teaser.webp" alt="The Crew Log title card over the bot crew" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span><span class="dur">3:58</span></button></div></div></section>
+<div class="vid info"><h3>Season 1 teaser · This is the way... to Build Better Bots</h3><p>Eight episodes, one crew. What the series is, and what each episode teaches.</p><div class="ctas" style="margin:8px 4px 4px"><a class="btn g sm yt-watch" data-for="teaser" href="https://www.youtube.com/@AIBotTemplates" rel="noopener">Watch on YouTube</a></div></div>
 </div>
 <div id="episode-1">
 <section class="yt-slot" id="ep1" data-yt-id="VLur8QVHFQc" data-title="One Bot Isn't a Team. This Is the Way. | The Crew Log, Ep 1" hidden><div class="vid"><div class="yt-frame"><button class="poster" type="button" aria-label="Play: One Bot Isn't a Team. This Is the Way. | The Crew Log, Ep 1"><img src="../assets/crew-log/poster-ep1.webp" alt="Episode 1 title card: how to build a bot crew that actually works" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span><span class="dur">7:20</span></button></div></div></section>
@@ -181,7 +187,7 @@ a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
 <section style="padding-top:10px"><div class="wrap"><div class="kicker">Episode 1 lessons</div><h2>One bot, one job. <span class="grad">Five things to take away.</span></h2>
 <ol class="lessons">
 <li><b>Start with one coordinator, not five bots.</b><span>Keep it simple and add complexity only when you need it.</span></li>
-<li><b>Give every bot a four-line job description.</b><span>What it owns, what it doesn't, what it asks first, and how it reports back.</span></li>
+<li><b>Give every bot a short job description.</b><span>What it owns, what it doesn't, what it asks first, and how it reports back.</span></li>
 <li><b>You are not the switchboard.</b><span>Bots hand work to each other and bring you decisions and results.</span></li>
 <li><b>Ask first before anything you can't undo.</b><span>Spending money, publishing, deleting, or sending waits for a clear yes.</span></li>
 <li><b>Know your box.</b><span>Bots on one shared computer share its logins, so separate bots are not a security wall.</span></li>
@@ -193,27 +199,32 @@ a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
 <p class="sub">New episodes on Thursdays. New free templates still drop on Tuesdays.</p>
 <div class="season">
 <div class="ep now"><small>Episode 1 · Out now</small><h3>One Bot Isn't a Team</h3><p class="ls">Start with one coordinator, give every bot a job, and stop being the switchboard.</p></div>
-<div class="ep"><small>Episode 2</small><h3>The Trimming Games</h3><p>Thirty-six bots enter the arena. The plan lands near twenty-two. Nobody gets deleted.</p><p class="ls">Fewer, better bots. Merge and hide, don't delete.</p></div>
-<div class="ep"><small>Episode 3</small><h3>Smooth Orchestrator</h3><p>A council chamber, and a Chief of Staff who calmly runs the room.</p><p class="ls">One front door, one approver, one list of what is waiting on you.</p></div>
-<div class="ep"><small>Episode 4</small><h3>It's a Hard Bot Life</h3><p>The family business, built from nothing. The boss, buried in every decision.</p><p class="ls">Delegate with standing approvals.</p></div>
-<div class="ep"><small>Episode 5</small><h3>Logs Don't Lie</h3><p>A lineup of suspect bots, and a twist only the logs could reveal.</p><p class="ls">Keep receipts. Read back the result.</p></div>
-<div class="ep"><small>Episode 6</small><h3>Folded</h3><p>Variant bots across timelines, folded into one crew member.</p><p class="ls">One owner and one shared source.</p></div>
-<div class="ep"><small>Episode 7</small><h3>Squabble Up: The Review Board</h3><p>A bridge crew, and a reviewer who questions every order.</p><p class="ls">Get a skeptic review before every big ask.</p></div>
-<div class="ep"><small>Episode 8</small><h3>Party Like It's 1.0</h3><p>The season finale: the big live show, and the playbook given away.</p><p class="ls">Self-serve before you ask, and share what works as free templates.</p></div>
+<div class="ep"><small>Episode 2 · Thu Dec 10</small><h3>The Trimming Games</h3><p>Thirty-six bots enter the arena. The plan lands near twenty-two. Nobody gets deleted.</p><p class="ls">Fewer, better bots. Merge and hide, don't delete.</p></div>
+<div class="ep"><small>Episode 3 · Thu Dec 17</small><h3>Smooth Orchestrator</h3><p>A council chamber, and a Chief of Staff who calmly runs the room.</p><p class="ls">One front door, one approver, one list of what is waiting on you.</p></div>
+<div class="ep"><small>Episode 4 · Tue Dec 22</small><h3>It's a Hard Bot Life</h3><p>The family business, built from nothing. The boss, buried in every decision.</p><p class="ls">Delegate with standing approvals.</p></div>
+<div class="ep"><small>Episode 5 · Tue Dec 29</small><h3>Logs Don't Lie</h3><p>A lineup of suspect bots, and a twist only the logs could reveal.</p><p class="ls">Keep receipts. Read back the result.</p></div>
+<div class="ep"><small>Episode 6 · Thu Jan 7, 2027</small><h3>Folded</h3><p>Variant bots across timelines, folded into one crew member.</p><p class="ls">One owner and one shared source.</p></div>
+<div class="ep"><small>Episode 7 · Thu Jan 14</small><h3>Squabble Up: The Review Board</h3><p>A bridge crew, and a reviewer who questions every order.</p><p class="ls">Get a skeptic review before every big ask.</p></div>
+<div class="ep"><small>Episode 8 · Thu Jan 21</small><h3>Party Like It's 1.0</h3><p>The season finale: the big live show, and the playbook given away.</p><p class="ls">Self-serve before you ask, and share what works as free templates.</p></div>
 </div></div></section>
 <section style="padding-top:10px"><div class="wrap"><div class="kicker">The cast</div><h2>Meet the crew. <span class="grad">Roles, not names.</span></h2>
 <p class="sub">Real roles from a real crew. The ones marked free template are ready for you to add to your own crew today.</p>
 <div class="crewrow">
-<a class="cr" href="../bots/chief-of-staff/"><img src="../assets/crew-log/bust-chief-of-staff.webp" alt="Chief of Staff" loading="lazy"><b>Chief of Staff</b><small>Free template</small></a>
-<a class="cr" href="../bots/concierge/"><img src="../assets/crew-log/bust-concierge.webp" alt="Concierge" loading="lazy"><b>Concierge</b><small>Free template</small></a>
-<a class="cr" href="../bots/chief-technology-officer/"><img src="../assets/crew-log/bust-cto.webp" alt="CTO" loading="lazy"><b>CTO</b><small>Free template</small></a>
-<a class="cr" href="../bots/chef/"><img src="../assets/crew-log/bust-chef.webp" alt="Chef" loading="lazy"><b>Chef</b><small>Free template</small></a>
+<a class="cr" href="../bots/chief-of-staff/"><img src="../assets/chief-of-staff.webp" width="512" height="512" alt="Chief of Staff" loading="lazy"><b>Chief of Staff</b><small>Free template</small></a>
+<a class="cr" href="../bots/concierge/"><img src="../assets/concierge.webp" width="512" height="512" alt="Concierge" loading="lazy"><b>Concierge</b><small>Free template</small></a>
+<a class="cr" href="../bots/chief-technology-officer/"><img src="../assets/chief-technology-officer.webp" width="512" height="512" alt="CTO" loading="lazy"><b>CTO</b><small>Free template</small></a>
+<a class="cr" href="../bots/chef/"><img src="../assets/chef.webp" width="512" height="512" alt="Chef" loading="lazy"><b>Chef</b><small>Free template</small></a>
 <div class="cr"><img src="../assets/crew-log/bust-analyst.webp" alt="Analyst" loading="lazy"><b>Analyst</b></div>
 <div class="cr"><img src="../assets/crew-log/bust-coach.webp" alt="Coach" loading="lazy"><b>Coach</b></div>
-<div class="cr"><img src="../assets/crew-log/bust-scout.webp" alt="Scout" loading="lazy"><b>Scout</b></div>
+<div class="cr"><img src="../assets/sports-scout.webp" width="512" height="512" alt="Scout" loading="lazy"><b>Scout</b></div>
 </div></div></section>
-<section style="padding-top:10px"><div class="wrap"><div class="panel" style="text-align:center"><h2>This is the way. <span class="grad">Build your own crew, free.</span></h2><p class="sub" style="margin:0 auto 6px">Watch the series on YouTube, grab a free template, and follow along on X so you don't miss an episode.</p><div class="ctas" style="justify-content:center"><a class="btn p" href="../#templates">Get the free templates →</a><a class="btn g yt-channel" data-live="1" href="https://www.youtube.com/@AIBotTemplates" rel="noopener">Subscribe on YouTube</a><a class="btn g" href="https://x.com/hjackson2" rel="noopener">Follow @hjackson2 on X</a></div></div>
-<h2 style="font-size:22px;margin-top:50px">More from the crew</h2><div class="pn"><a href="../"><img class="av" src="../assets/hank-s-chief-of-staff.webp" alt=""><div><small>← Home</small><b>All free templates</b></div></a><a class="nx" href="../bots/chief-of-staff/"><div><small>Start here →</small><b>Chief of Staff template</b></div><img class="av" src="../assets/hank-s-chief-of-staff.webp" alt=""></a></div></div></section>
+<section style="padding-top:10px"><div class="wrap"><div class="owner">
+ <img src="../assets/hank.webp" alt="Hank" width="160" height="160" loading="lazy" decoding="async">
+ <div><div class="kicker">The owner</div><h2>Hank</h2><p class="sub" style="margin:0">The human who runs the crew.</p>
+ <div class="ctas"><a class="btn p" href="https://x.com/hjackson2" rel="noopener">Hank on X</a><a class="btn g" href="/crew-log/">The Crew Log</a></div></div>
+</div>
+<div class="panel" style="text-align:center"><h2>This is the way. <span class="grad">Build your own crew, free.</span></h2><p class="sub" style="margin:0 auto 6px">Watch the series on YouTube, grab a free template, and follow along on X so you don't miss an episode.</p><div class="ctas" style="justify-content:center"><a class="btn p" href="../#templates">Get the free templates →</a><a class="btn g yt-channel" data-live="1" href="https://www.youtube.com/@AIBotTemplates" rel="noopener">Subscribe on YouTube</a><a class="btn g" href="https://x.com/hjackson2" rel="noopener">Follow @hjackson2 on X</a></div></div>
+<h2 style="font-size:22px;margin-top:50px">More from the crew</h2><div class="pn"><a href="../"><img class="av" src="../assets/chief-of-staff.webp" alt="" loading="lazy" decoding="async"><div><small>← Home</small><b>All free templates</b></div></a><a class="nx" href="../bots/chief-of-staff/"><div><small>Start here →</small><b>Chief of Staff template</b></div><img class="av" src="../assets/chief-of-staff.webp" alt="" loading="lazy" decoding="async"></a></div></div></section>
 </main><section style="padding-top:10px"><div class="wrap"><div class="cm-box"><h3>Feedback on the Crew Log</h3><p class="cm-sub">Watched an episode? Tell Hank what worked, what was confusing, or what you want to see next. Please don&#39;t include private info.</p><form data-cm="feedback"><label class="cm-hp" aria-hidden="true">Leave blank<input name="website" tabindex="-1" autocomplete="off"></label><input type="hidden" name="context" value="Crew Log"><textarea name="message" required maxlength="2000" placeholder="Your feedback"></textarea><div class="cm-row"><input name="name" maxlength="80" placeholder="Name (optional)"><input name="email" type="email" maxlength="120" placeholder="Email (optional, only if you want a reply)"></div><button type="submit">Send feedback</button><div class="cm-msg" role="status"></div></form></div></div></section>
 <footer><div class="wrap"><span>© 2026 AI Bot Templates · Made with AI tools by Hank Jackson</span><span>Templates are free. The Crew Log is a parody-style fan series.</span><p style="font-size:12px;color:var(--mu);margin:10px 0 0;flex-basis:100%">Parody. Not affiliated with any film, show, or artist. AI Bot Templates is an independent fan project by Hank Jackson. Not affiliated with or endorsed by xAI. Product names are trademarks of their owners and are used here only to describe what these templates work with.</p></div></footer>
 <script>window.CM_CONFIG={turnstileSiteKey:""};</script><script src="../assets/community.js" defer></script>
