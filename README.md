@@ -1,0 +1,38 @@
+# aibottemplates-site
+
+Static site for **[AI Bot Templates](https://aibottemplates.com)** — free [Grok Bot](https://grok.com) templates from a personal bot crew, released one at a time in org-chart order. The site's line is "One person. A full executive team of AI bots." Every listed template is free.
+
+Live site: [https://aibottemplates.com](https://aibottemplates.com)
+
+## What's on the site
+
+- A homepage with the crew story, an org chart, and links to each template page.
+- Individual pages under `/bots/` for the templates listed on the site. As of 2026-12-07 the sitemap and homepage list 19 bots, starting with Chief of Staff (2026-10-06) and running through The Morning Newspaper (2026-11-24). New templates are described as dropping on Tuesdays.
+- Official `x.ai/bot/` share links and, for most releases, an X post. Three examples:
+
+  - [Chief of Staff](https://x.ai/bot/npnG9DhKdJOlD1nmzJxXK)
+  - [Chief Administrative Officer](https://x.ai/bot/sqJpRQBtQTdPJ-L1C8-7k)
+  - [Health Coach](https://x.ai/bot/YT5ogjDNfbE9AW4OhfEo1)
+
+ - **Build Better Bots: The Crew Log** — a short video series about building a bot crew ([/crew-log/](https://aibottemplates.com/crew-log/)). Episode 1 is on [YouTube](https://youtu.be/VLur8QVHFQc). The site also points to [youtube.com/@AIBotTemplates](https://www.youtube.com/@AIBotTemplates) and [x.com/hjackson2](https://x.com/hjackson2).
+ - A community-news section fed by `news.json`.
+ 
+ ## How it's built and hosted
+ 
+ This repo is a static HTML/CSS/JS site (no build step or package manifest). It is published with [GitHub Pages](https://docs.github.com/pages). The custom domain `aibottemplates.com` is set in the repo's `CNAME` file.
+ 
+ The live site responds with `server: GitHub.com`, which matches that hosting.
+ 
+ ## Repo layout
+ 
+ - `index.html` — homepage (includes the template list)
+ - `CNAME` — `aibottemplates.com`
+ - `bots/` — one folder per template page
+ - `crew-log/` — the Crew Log series page
+ - `assets/`, `news.json`, `sitemap.xml`, `robots.txt`
+
+## Links
+
+- Live site: [aibottemplates.com](https://aibottemplates.com)
+- All templates: [aibottemplates.com](https://aibottemplates.com) (full list on the homepage and in the sitemap)
+ 
