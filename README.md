@@ -14,7 +14,7 @@ Live site: [https://aibottemplates.com](https://aibottemplates.com)
   - [Chief Administrative Officer](https://x.ai/bot/sqJpRQBtQTdPJ-L1C8-7k)
   - [Health Coach](https://x.ai/bot/YT5ogjDNfbE9AW4OhfEo1)
 
- - **Build Better Bots: The Crew Log** — a short video series about building a bot crew ([/crew-log/](https://aibottemplates.com/crew-log/)). Episode 1 is on [YouTube](https://youtu.be/VLur8QVHFQc). The site also points to [youtube.com/@AIBotTemplates](https://www.youtube.com/@AIBotTemplates) and [x.com/hjackson2](https://x.com/hjackson2).
+ - **Build Better Bots: The Crew Log** — a short video series about building a bot crew ([/crew-log/](https://aibottemplates.com/crew-log/)). The [Season 1 teaser](https://youtu.be/itRUmrdvF4g) and [Episode 1](https://youtu.be/RtxSEXphAiY) are on YouTube. The site also points to [youtube.com/@AIBotTemplates](https://www.youtube.com/@AIBotTemplates) and [x.com/hjackson2](https://x.com/hjackson2).
  - A community-news section fed by `news.json`.
  
  ## How it's built and hosted
