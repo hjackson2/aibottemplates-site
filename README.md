@@ -35,4 +35,5 @@ Live site: [https://aibottemplates.com](https://aibottemplates.com)
 
 - Live site: [aibottemplates.com](https://aibottemplates.com)
 - All templates: [aibottemplates.com](https://aibottemplates.com) (full list on the homepage and in the sitemap)
+- [Try Grok Bot free](https://grok.com/refer/bot?code=J4MZQ5VHDWBC)
  
