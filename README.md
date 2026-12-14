@@ -7,7 +7,7 @@ Live site: [https://aibottemplates.com](https://aibottemplates.com)
 ## What's on the site
 
 - A homepage with the crew story, an org chart, and links to each template page.
-- Individual pages under `/bots/` for the templates listed on the site. As of 2026-12-07 the sitemap and homepage list 19 bots, starting with Chief of Staff (2026-10-06) and running through The Morning Newspaper (2026-11-24). New templates are described as dropping on Tuesdays.
+- Individual pages under `/bots/` for the templates listed on the site. As of 2026-12-14 the sitemap and homepage list 20 bots, starting with Chief of Staff (2026-10-06) and running through App Developer (2026-12-14). New templates are described as dropping on Tuesdays.
 - Official `x.ai/bot/` share links and, for most releases, an X post. Three examples:
 
   - [Chief of Staff](https://x.ai/bot/npnG9DhKdJOlD1nmzJxXK)
