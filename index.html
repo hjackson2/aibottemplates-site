@@ -9,10 +9,13 @@
 <link rel="icon" href="assets/chief-of-staff.webp" type="image/webp">
 <link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-hank-cos-800-mobile.webp" media="(max-width: 800px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-hank-cos-1280.webp" media="(min-width: 801px) and (max-width: 1280px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-hank-cos-2000.webp" media="(min-width: 1281px) and (max-width: 2000px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-hank-cos-2560.webp" media="(min-width: 2001px)" fetchpriority="high">
+<meta property="og:image" content="https://aibottemplates.com/assets/og-crew-log.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://aibottemplates.com/assets/og-crew-log.jpg">
+<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-ep2-800-mobile.webp" media="(max-width: 800px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-ep2-1280.webp" media="(min-width: 801px) and (max-width: 1280px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-ep2-2000.webp" media="(min-width: 1281px) and (max-width: 2000px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-ep2-2560.webp" media="(min-width: 2001px)" fetchpriority="high">
 <style>
 :root{--bg:#05070f;--bg2:#0a0f1f;--card:#0e1428cc;--line:#1d2a4a;--tx:#e8ecf8;--mu:#93a0c2;--c1:#3ee6ff;--c2:#8b5cff;--c3:#ffcc4d;--ok:#3dffa8;--r:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -196,12 +199,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <header class="hero" id="top">
  <canvas id="net" aria-hidden="true"></canvas>
- <!-- Homepage hero. Wide screens use crew-hero-hank-cos-2560.webp; 2000, 1280 and 800-mobile cover smaller screens. -->
+ <!-- Homepage hero. Wide screens use crew-hero-ep2-2560.webp; 2000, 1280 and 800-mobile cover smaller screens. -->
  <picture class="hero-shot">
- <source media="(max-width: 800px)" srcset="assets/hero/crew-hero-hank-cos-800-mobile.webp" type="image/webp">
- <source media="(max-width: 1280px)" srcset="assets/hero/crew-hero-hank-cos-1280.webp" type="image/webp">
- <source media="(max-width: 2000px)" srcset="assets/hero/crew-hero-hank-cos-2000.webp" type="image/webp">
- <img src="assets/hero/crew-hero-hank-cos-2560.webp" alt="Hank standing with the Chief of Staff and the Grok Bot crew around a table" width="2560" height="1440" fetchpriority="high" decoding="async">
+ <source media="(max-width: 800px)" srcset="assets/hero/crew-hero-ep2-800-mobile.webp" type="image/webp">
+ <source media="(max-width: 1280px)" srcset="assets/hero/crew-hero-ep2-1280.webp" type="image/webp">
+ <source media="(max-width: 2000px)" srcset="assets/hero/crew-hero-ep2-2000.webp" type="image/webp">
+ <img src="assets/hero/crew-hero-ep2-2560.webp" alt="Hank with the bot crew in the arena, from The Crew Log Episode 2" width="2560" height="1440" fetchpriority="high" decoding="async">
 </picture>
  <div class="wrap">
   <div class="hero-copy">
@@ -245,8 +248,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       '<span class="lep-play" aria-hidden="true"></span>' +
       '<div class="lep-copy">' +
         '<span class="eyebrow"><span class="dot" aria-hidden="true"></span>Latest episode</span>' +
-        '<p class="lep-title" id="latest-ep-title">Build Better Bots: <span class="grad">The Crew Log</span>, Season ' + season + '</p>' +
-        '<p class="lep-line">Episode ' + episode + ' is out now. One true story and one lesson per episode on building a bot crew. Made with AI tools.</p>' +
+        '<p class="lep-title" id="latest-ep-title"><a href="' + href + '" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit">Build Better Bots: <span class="grad">The Crew Log</span>, Season ' + season + '</a></p>' +
+        '<p class="lep-line"><a href="' + href + '" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit">Episode ' + episode + ' is out now. One true story and one lesson per episode on building a bot crew. Made with AI tools.</a></p>' +
       '</div>' +
       '<div class="ctas">' +
         '<a class="btn p" href="' + href + '" target="_blank" rel="noopener noreferrer">Watch Episode ' + episode + '</a>' +
@@ -273,7 +276,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  <p class="sub">So I organized my bots like a company. Ask one bot for everything and you get one generalist. Give each bot a job, a boss and a lane, and they start to work like staff.</p></div>
  <div class="story">
   <div class="chap reveal"><img class="av" src="assets/chief-of-staff.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><div class="num">01 · DELEGATE</div><h3>A Chief of Staff on top</h3><p>One point of contact. You say what you need; the Chief of Staff routes it to the right direct report and follows up.</p></div>
-  <div class="chap reveal"><img class="av" src="assets/chief-technology-officer.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><div class="num">02 · SPECIALIZE</div><h3>Executives own a lane</h3><p>Entrepreneur, Health Coach, CAO, Concierge, Sports Agent, CTO, CFO, Legal Advisor. Each one knows its area and stays in it.</p></div>
+  <div class="chap reveal"><img class="av" src="assets/chief-technology-officer.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><div class="num">02 · SPECIALIZE</div><h3>Executives own a lane</h3><p>Entrepreneur, Health Coach, CAO, Inspector General, Sports Agent, CTO, CFO, Legal Advisor. Each one knows its area and stays in it.</p></div>
   <div class="chap reveal"><img class="av" src="assets/chef.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><div class="num">03 · SCALE</div><h3>Every lane runs a team</h3><p>Reports have their own specialists: a Chef under Health, a Travel Agent under the CAO, a Stockbroker under the Entrepreneur.</p></div>
  </div>
 </div></section>
@@ -349,7 +352,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  <p class="note">*Not financial advice. Not legal advice. You make the calls.</p>
 </div></section>
 
-<section id="crewlog" style="padding:20px 0 10px"><div class="wrap reveal"><div style="border:1px solid #1d2a4a;border-radius:18px;padding:28px;background:linear-gradient(160deg,#0e1530,#070a16);display:flex;gap:24px;align-items:center;flex-wrap:wrap;justify-content:space-between"><div style="max-width:680px"><a class="kicker" href="/crew-log/#episode-2" style="text-decoration:none">Episode 2 out now</a><h2 style="font-size:clamp(26px,3.4vw,40px);margin:8px 0 8px">Build Better Bots: <span class="grad">The Crew Log</span></h2><p class="sub" style="margin:0">How to build a bot crew in Grok Bot that actually works. One true story and one lesson per episode, told by the crew.</p>
+<section id="crewlog" style="padding:20px 0 10px"><div class="wrap reveal"><div style="border:1px solid #1d2a4a;border-radius:18px;padding:28px;background:linear-gradient(160deg,#0e1530,#070a16);display:flex;gap:24px;align-items:center;flex-wrap:wrap;justify-content:space-between"><div style="max-width:680px"><a class="kicker" href="https://youtu.be/BJejz5iXf6I" rel="noopener" style="text-decoration:none">Episode 2 out now</a><h2 style="font-size:clamp(26px,3.4vw,40px);margin:8px 0 8px">Build Better Bots: <span class="grad">The Crew Log</span></h2><p class="sub" style="margin:0">How to build a bot crew in Grok Bot that actually works. One true story and one lesson per episode, told by the crew. <a href="https://youtu.be/O79KmpNDC7w" rel="noopener">Season 1 preview</a> · <a href="https://youtu.be/WmXNHMU8ft8" rel="noopener">Episode 1</a> · <a href="https://youtu.be/BJejz5iXf6I" rel="noopener">Episode 2</a></p>
 <div class="crewmini" aria-hidden="true"><img src="assets/chief-of-staff.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><img src="assets/chief-technology-officer.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><img src="assets/concierge.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><img src="assets/chef.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><img src="assets/sports-scout.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><img src="assets/stockbroker.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></div></div><div class="ctas"><a class="btn p" href="crew-log/">Watch the Crew Log →</a></div></div></div></section>
 
 <section id="templates" style="padding-top:20px"><div class="wrap">
@@ -382,7 +385,7 @@ const BOTS=[
  {d:'Wed Oct 7',n:'Entrepreneur',r:'Ventures and side projects',a:'entrepreneur',u:'scvcDPnSH2_sj3pH6ONCR',p:'2107967069543075893'},
  {d:'Wed Oct 7',n:'Health Coach',r:'Nutrition, fitness and habits',a:'health-coach',u:'YT5ogjDNfbE9AW4OhfEo1',p:'2107967216075313326'},
  {d:'Wed Oct 7',n:'Chief Administrative Officer',r:'Household, travel and admin',a:'chief-administrative-officer',u:'sqJpRQBtQTdPJ-L1C8-7k',p:'2107967334606385469'},
- {d:'Tue Oct 13',n:'Concierge',r:'Keeps improving how the crew serves you',a:'concierge',u:'UFz5-3wRCSjxXx7OysfLQ',p:'2110191707761320376'},
+ {d:'Tue Oct 13',n:'Inspector General',r:'Keeps improving how the crew serves you',a:'concierge',u:'UFz5-3wRCSjxXx7OysfLQ',p:'2110191707761320376'},
  {d:'Tue Oct 13',n:'Sports Agent',r:'Leagues, teams and sports news',a:'sports-agent',u:'hSGXBCV0eXwK8MLRdW9bq',p:'2110192325079011615'},
  {d:'Tue Oct 13',n:'CTO',r:'Tech research and explainers',a:'chief-technology-officer',u:'3VoxlbXnYC74FDZN1GVmz',p:'2110192638125039832'},
  {d:'Tue Oct 13',n:'CFO',r:'Budgets, bills and cash flow',a:'chief-financial-officer',u:'WV324ip4rhNCbkRyhEmdH',p:'2110192926928015452',x:'Not financial advice'},
@@ -400,12 +403,12 @@ const BOTS=[
  {d:'Mon Dec 14',n:'App Developer',r:'Builds, packages and updates your personal apps, from web apps to Android phone and watch apps, with tested releases, clear previews and one-step rollbacks.',a:'app-developer',u:'0FV6h6-bGBFNZ_9Bwiw67'}
 ];
 const LIVE=new Set(BOTS.map(b=>b.n));
-const SLUG={'Chief of Staff':'chief-of-staff','Entrepreneur':'entrepreneur','Health Coach':'health-coach','Chief Administrative Officer':'chief-administrative-officer','Concierge':'concierge','Sports Agent':'sports-agent','CTO':'chief-technology-officer','CFO':'chief-financial-officer','Legal Advisor':'legal-advisor','APA League Manager':'apa-league-manager','Side Hustle Builder':'side-hustle-builder','Fantasy Football Manager':'fantasy-football-manager','Sports Scout':'sports-scout','Family App Builder':'family-app-builder','Stockbroker':'stockbroker','Workout':'workout','Chef':'chef','Travel Agent':'travel-agent','The Morning Newspaper':'the-morning-newspaper','App Developer':'app-developer'};
+const SLUG={'Chief of Staff':'chief-of-staff','Entrepreneur':'entrepreneur','Health Coach':'health-coach','Chief Administrative Officer':'chief-administrative-officer','Inspector General':'concierge','Sports Agent':'sports-agent','CTO':'chief-technology-officer','CFO':'chief-financial-officer','Legal Advisor':'legal-advisor','APA League Manager':'apa-league-manager','Side Hustle Builder':'side-hustle-builder','Fantasy Football Manager':'fantasy-football-manager','Sports Scout':'sports-scout','Family App Builder':'family-app-builder','Stockbroker':'stockbroker','Workout':'workout','Chef':'chef','Travel Agent':'travel-agent','The Morning Newspaper':'the-morning-newspaper','App Developer':'app-developer'};
 const ORG=[
  {n:'Entrepreneur',a:'entrepreneur',t:[['Side Hustle Builder','side-hustle-builder'],['Stockbroker','stockbroker'],['Family App Builder','family-app-builder']]},
  {n:'Health Coach',a:'health-coach',t:[['Chef','chef'],['Takeout Ordering','takeout-ordering'],['Whole Foods Shopper','whole-foods-shopper'],['Workout','workout']]},
  {n:'Chief Administrative Officer',s:'CAO',a:'chief-administrative-officer',t:[['Household','household'],['Photos Bot','photos-bot'],['Travel Agent','travel-agent'],['The Morning Newspaper','the-morning-newspaper'],['Spam Purge','spam-purge']]},
- {n:'Concierge',a:'concierge',t:[]},
+ {n:'Inspector General',a:'concierge',t:[]},
  {n:'Sports Agent',a:'sports-agent',t:[['Sports Scout','sports-scout'],['APA League Manager','apa-league-manager'],['Fantasy Football Manager','fantasy-football-manager']]},
  {n:'CTO',a:'chief-technology-officer',t:[['App Developer','app-developer']]},
  {n:'CFO',a:'chief-financial-officer',t:[]},
