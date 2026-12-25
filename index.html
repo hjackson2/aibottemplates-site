@@ -12,10 +12,7 @@
 <meta property="og:image" content="https://aibottemplates.com/assets/og-crew-log.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://aibottemplates.com/assets/og-crew-log.jpg">
-<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-ep2-800-mobile.webp" media="(max-width: 800px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-ep2-1280.webp" media="(min-width: 801px) and (max-width: 1280px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-ep2-2000.webp" media="(min-width: 1281px) and (max-width: 2000px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="assets/hero/crew-hero-ep2-2560.webp" media="(min-width: 2001px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/crew-log/hero-group-wide.webp" fetchpriority="high">
 <style>
 :root{--bg:#05070f;--bg2:#0a0f1f;--card:#0e1428cc;--line:#1d2a4a;--tx:#e8ecf8;--mu:#93a0c2;--c1:#3ee6ff;--c2:#8b5cff;--c3:#ffcc4d;--ok:#3dffa8;--r:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -39,7 +36,7 @@ nav .links a{text-decoration:none}nav .links a:hover{color:var(--tx)}
 .hero{position:relative;padding:80px 0 36px;overflow:hidden}
 #net{position:absolute;inset:0;width:100%;height:100%;opacity:.28;pointer-events:none}
 .hero-shot{position:relative;z-index:1;display:block;width:min(100%,2560px);margin:0 auto}
-.hero-shot img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center 42%;background:#05070f}
+.hero-shot img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center 38%;background:#05070f}
 .hero-copy{position:relative;z-index:2;max-width:740px;padding-top:28px}
 .hero .lep{position:relative;z-index:2;margin-top:8px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--c1);padding:8px 14px;border:1px solid #3ee6ff40;border-radius:999px;background:#3ee6ff0d}
@@ -199,12 +196,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <header class="hero" id="top">
  <canvas id="net" aria-hidden="true"></canvas>
- <!-- Homepage hero. Wide screens use crew-hero-ep2-2560.webp; 2000, 1280 and 800-mobile cover smaller screens. -->
+ <!-- Homepage hero. Wide group shot of the Crew Log bots with Hank. -->
  <picture class="hero-shot">
- <source media="(max-width: 800px)" srcset="assets/hero/crew-hero-ep2-800-mobile.webp" type="image/webp">
- <source media="(max-width: 1280px)" srcset="assets/hero/crew-hero-ep2-1280.webp" type="image/webp">
- <source media="(max-width: 2000px)" srcset="assets/hero/crew-hero-ep2-2000.webp" type="image/webp">
- <img src="assets/hero/crew-hero-ep2-2560.webp" alt="Hank with the bot crew in the arena, from The Crew Log Episode 2" width="2560" height="1440" fetchpriority="high" decoding="async">
+ <source type="image/webp" srcset="assets/crew-log/hero-group-wide.webp">
+ <img src="assets/crew-log/hero-group-wide.jpg" srcset="assets/crew-log/hero-group-wide.jpg 1600w, assets/crew-log/hero-group-wide-2400.jpg 2400w" sizes="100vw" alt="The Crew Log bot crew with Hank" width="1600" height="900" fetchpriority="high" decoding="async">
 </picture>
  <div class="wrap">
   <div class="hero-copy">
