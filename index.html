@@ -50,7 +50,8 @@ nav .links a{text-decoration:none}nav .links a:hover{color:var(--tx)}
 .hero-face{display:flex;flex-direction:column;align-items:center;gap:10px;width:100%;max-width:100%;min-width:0;padding:8px 6px 10px;border-radius:18px;border:1px solid transparent;text-decoration:none;color:var(--tx);transition:transform .2s,border-color .2s,background .2s,box-shadow .2s}
 .hero-face img{width:min(100%,128px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:26px;border:2px solid #3ee6ff70;background:#0a0f1f;box-shadow:0 0 0 4px #3ee6ff14,0 12px 28px #02040a99}
 .hero-face.hank img{border-color:#ffcc4d99;box-shadow:0 0 0 4px #ffcc4d1a,0 12px 28px #02040a99}
-.hero-face-name{display:block;width:100%;min-height:2.6em;font-size:13px;font-weight:700;line-height:1.3;text-align:center;color:var(--tx);overflow-wrap:break-word;hyphens:manual}
+.hero-face-name{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:1px;width:100%;min-height:3.9em;font-size:13px;font-weight:700;line-height:1.25;text-align:center;color:var(--tx);overflow-wrap:break-word;hyphens:manual}
+.hero-face-alias{display:block;font-weight:650;color:#c5d0ee;white-space:nowrap}
 .hero-face:hover,.hero-face:focus-visible{transform:translateY(-6px);background:#ffffff0a;border-color:#3ee6ff66;box-shadow:0 14px 32px #3ee6ff24}
 .hero-face:hover img,.hero-face:focus-visible img{border-color:var(--c1);box-shadow:0 0 0 4px #3ee6ff33,0 0 28px #3ee6ff70}
 .hero-face.hank:hover img,.hero-face.hank:focus-visible img{border-color:var(--c3);box-shadow:0 0 0 4px #ffcc4d33,0 0 28px #ffcc4d66}
@@ -71,8 +72,8 @@ h1{font-size:clamp(40px,6.2vw,80px);line-height:1.02;letter-spacing:-.035em;marg
 .owner{display:flex;gap:22px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:24px;padding:28px;background:linear-gradient(160deg,#0e1530,#070a16)}
 .owner img{width:160px;height:160px;border-radius:28px;object-fit:cover;border:2px solid var(--c1);box-shadow:0 0 0 4px #3ee6ff1f;background:#0a0f1f;flex:none}
 .owner h2{margin:6px 0 8px}
-@media (max-width:980px){.hero-crew{padding:6px 18px 0}.hero-crew-row{gap:12px 8px;padding:16px 10px 14px}.hero-face{padding:6px 4px 8px;gap:8px}.hero-face img{width:min(100%,112px);border-radius:22px}.hero-face-name{font-size:12px;min-height:2.7em}}
-@media (max-width:700px){.owner{flex-direction:column;text-align:center}.owner .ctas{justify-content:center}.hero-copy{padding-top:18px}.hero-crew-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;padding:14px 12px 12px;border-radius:20px}.hero-face img{width:min(100%,118px);border-radius:22px}.hero-face-name{font-size:13px;min-height:2.6em}}
+@media (max-width:980px){.hero-crew{padding:6px 18px 0}.hero-crew-row{gap:12px 8px;padding:16px 10px 14px}.hero-face{padding:6px 4px 8px;gap:8px}.hero-face img{width:min(100%,112px);border-radius:22px}.hero-face-name{font-size:12px;min-height:3.8em}}
+@media (max-width:700px){.owner{flex-direction:column;text-align:center}.owner .ctas{justify-content:center}.hero-copy{padding-top:18px}.hero-crew-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;padding:14px 12px 12px;border-radius:20px}.hero-face img{width:min(100%,118px);border-radius:22px}.hero-face-name{font-size:13px;min-height:3.9em}}
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:8px;position:relative;z-index:3}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;backdrop-filter:blur(8px)}
@@ -222,41 +223,41 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <img src="assets/hank.webp" alt="" width="128" height="128" fetchpriority="high" decoding="async">
     <span class="hero-face-name">Hank</span>
    </a>
-   <a class="hero-face" href="/bots/chief-of-staff/" title="Chief of Staff" aria-label="Read the Chief of Staff story">
+   <a class="hero-face" href="/bots/chief-of-staff/" title="Chief of Staff (Rex)" aria-label="Read the Chief of Staff (Rex) story">
     <img src="assets/chief-of-staff.webp" alt="" width="128" height="128" decoding="async">
-    <span class="hero-face-name">Chief of Staff</span>
+    <span class="hero-face-name">Chief of Staff <span class="hero-face-alias">(Rex)</span></span>
    </a>
-   <a class="hero-face" href="/bots/concierge/" title="Inspector General" aria-label="Read the Inspector General story">
+   <a class="hero-face" href="/bots/concierge/" title="Inspector General (Rigel)" aria-label="Read the Inspector General (Rigel) story">
     <img src="assets/concierge.webp" alt="" width="128" height="128" decoding="async">
-    <span class="hero-face-name">Inspector General</span>
+    <span class="hero-face-name">Inspector General <span class="hero-face-alias">(Rigel)</span></span>
    </a>
-   <a class="hero-face" href="/bots/chief-administrative-officer/" title="Chief Administrative Officer" aria-label="Read the Chief Administrative Officer story">
+   <a class="hero-face" href="/bots/chief-administrative-officer/" title="Chief Administrative Officer (Lux)" aria-label="Read the Chief Administrative Officer (Lux) story">
     <img src="assets/chief-administrative-officer.webp" alt="" width="128" height="128" decoding="async">
-    <span class="hero-face-name">Chief Administrative Officer</span>
+    <span class="hero-face-name">Chief Administrative Officer <span class="hero-face-alias">(Lux)</span></span>
    </a>
-   <a class="hero-face" href="/bots/chief-financial-officer/" title="Chief Financial Officer" aria-label="Read the Chief Financial Officer story">
+   <a class="hero-face" href="/bots/chief-financial-officer/" title="Chief Financial Officer (Celeste)" aria-label="Read the Chief Financial Officer (Celeste) story">
     <img src="assets/chief-financial-officer.webp" alt="" width="128" height="128" decoding="async">
-    <span class="hero-face-name">Chief Financial Officer</span>
+    <span class="hero-face-name">Chief Financial Officer <span class="hero-face-alias">(Celeste)</span></span>
    </a>
-   <a class="hero-face" href="/bots/chief-technology-officer/" title="Chief Technology Officer" aria-label="Read the Chief Technology Officer story">
+   <a class="hero-face" href="/bots/chief-technology-officer/" title="Chief Technology Officer (Lumen)" aria-label="Read the Chief Technology Officer (Lumen) story">
     <img src="assets/chief-technology-officer.webp" alt="" width="128" height="128" decoding="async">
-    <span class="hero-face-name">Chief Technology Officer</span>
+    <span class="hero-face-name">Chief Technology Officer <span class="hero-face-alias">(Lumen)</span></span>
    </a>
-   <a class="hero-face" href="/bots/entrepreneur/" title="Entrepreneur" aria-label="Read the Entrepreneur story">
+   <a class="hero-face" href="/bots/entrepreneur/" title="Entrepreneur (Leo)" aria-label="Read the Entrepreneur (Leo) story">
     <img src="assets/entrepreneur.webp" alt="" width="128" height="128" decoding="async">
-    <span class="hero-face-name">Entrepreneur</span>
+    <span class="hero-face-name">Entrepreneur <span class="hero-face-alias">(Leo)</span></span>
    </a>
-   <a class="hero-face" href="/bots/health-coach/" title="Health Coach" aria-label="Read the Health Coach story">
+   <a class="hero-face" href="/bots/health-coach/" title="Health Coach (Zenith)" aria-label="Read the Health Coach (Zenith) story">
     <img src="assets/health-coach.webp" alt="" width="128" height="128" decoding="async">
-    <span class="hero-face-name">Health Coach</span>
+    <span class="hero-face-name">Health Coach <span class="hero-face-alias">(Zenith)</span></span>
    </a>
-   <a class="hero-face" href="/bots/legal-advisor/" title="Legal Advisor" aria-label="Read the Legal Advisor story">
+   <a class="hero-face" href="/bots/legal-advisor/" title="Legal Advisor (Claudia)" aria-label="Read the Legal Advisor (Claudia) story">
     <img src="assets/legal-advisor.webp" alt="" width="128" height="128" decoding="async">
-    <span class="hero-face-name">Legal Advisor</span>
+    <span class="hero-face-name">Legal Advisor <span class="hero-face-alias">(Claudia)</span></span>
    </a>
-   <a class="hero-face" href="/bots/sports-agent/" title="Sports Agent" aria-label="Read the Sports Agent story">
+   <a class="hero-face" href="/bots/sports-agent/" title="Sports Agent (Helios)" aria-label="Read the Sports Agent (Helios) story">
     <img src="assets/sports-agent.webp" alt="" width="128" height="128" decoding="async">
-    <span class="hero-face-name">Sports Agent</span>
+    <span class="hero-face-name">Sports Agent <span class="hero-face-alias">(Helios)</span></span>
    </a>
   </div>
  </nav>
