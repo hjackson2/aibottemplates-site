@@ -12,10 +12,15 @@
 <meta property="og:image" content="https://aibottemplates.com/assets/og-crew-log.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://aibottemplates.com/assets/og-crew-log.jpg">
-<link rel="preload" as="image" type="image/webp" href="assets/crew-log/hero-group-wide.webp" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/hank.webp" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/chief-of-staff.webp">
+<link rel="preload" as="image" type="image/webp" href="assets/concierge.webp">
+<link rel="preload" as="image" type="image/webp" href="assets/chief-technology-officer.webp">
+<link rel="preload" as="image" type="image/webp" href="assets/fantasy-football-manager.webp">
+<link rel="preload" as="image" type="image/webp" href="assets/stockbroker.webp">
 <style>
 :root{--bg:#05070f;--bg2:#0a0f1f;--card:#0e1428cc;--line:#1d2a4a;--tx:#e8ecf8;--mu:#93a0c2;--c1:#3ee6ff;--c2:#8b5cff;--c3:#ffcc4d;--ok:#3dffa8;--r:18px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
 body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}img{display:block;max-width:100%}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
@@ -35,8 +40,16 @@ nav .links a{text-decoration:none}nav .links a:hover{color:var(--tx)}
 /* hero */
 .hero{position:relative;padding:80px 0 36px;overflow:hidden}
 #net{position:absolute;inset:0;width:100%;height:100%;opacity:.28;pointer-events:none}
-.hero-shot{position:relative;z-index:1;display:block;width:min(100%,2560px);margin:0 auto}
-.hero-shot img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center 38%;background:#05070f}
+.hero-crew{position:relative;z-index:2;width:min(100%,1180px);margin:0 auto;padding:8px 24px 0}
+.hero-crew-kicker{margin:0 0 14px;padding:0 8px;text-align:center;font:600 12px/1.35 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--c1)}
+.hero-crew-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:start;padding:18px 16px 16px;border:1px solid #3ee6ff33;border-radius:24px;background:radial-gradient(120% 140% at 50% 0%,#3ee6ff18,transparent 52%),linear-gradient(180deg,#10182f,#070b16);box-shadow:0 18px 48px #02040a99,inset 0 0 0 1px #ffffff0d}
+.hero-face{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0;padding:8px 4px 10px;border-radius:18px;border:1px solid transparent;text-decoration:none;color:var(--tx);transition:transform .2s,border-color .2s,background .2s,box-shadow .2s}
+.hero-face img{width:min(100%,148px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:28px;border:2px solid #3ee6ff70;background:#0a0f1f;box-shadow:0 0 0 4px #3ee6ff14,0 12px 28px #02040a99}
+.hero-face.hank img{border-color:#ffcc4d99;box-shadow:0 0 0 4px #ffcc4d1a,0 12px 28px #02040a99}
+.hero-face-name{display:block;width:100%;min-height:2.5em;font-size:13px;font-weight:700;line-height:1.25;text-align:center;color:var(--tx);overflow-wrap:anywhere}
+.hero-face:hover,.hero-face:focus-visible{transform:translateY(-6px);background:#ffffff0a;border-color:#3ee6ff66;box-shadow:0 14px 32px #3ee6ff24}
+.hero-face:hover img,.hero-face:focus-visible img{border-color:var(--c1);box-shadow:0 0 0 4px #3ee6ff33,0 0 28px #3ee6ff70}
+.hero-face.hank:hover img,.hero-face.hank:focus-visible img{border-color:var(--c3);box-shadow:0 0 0 4px #ffcc4d33,0 0 28px #ffcc4d66}
 .hero-copy{position:relative;z-index:2;max-width:740px;padding-top:28px}
 .hero .lep{position:relative;z-index:2;margin-top:8px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--c1);padding:8px 14px;border:1px solid #3ee6ff40;border-radius:999px;background:#3ee6ff0d}
@@ -54,6 +67,7 @@ h1{font-size:clamp(40px,6.2vw,80px);line-height:1.02;letter-spacing:-.035em;marg
 .owner{display:flex;gap:22px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:24px;padding:28px;background:linear-gradient(160deg,#0e1530,#070a16)}
 .owner img{width:160px;height:160px;border-radius:28px;object-fit:cover;border:2px solid var(--c1);box-shadow:0 0 0 4px #3ee6ff1f;background:#0a0f1f;flex:none}
 .owner h2{margin:6px 0 8px}
+@media (max-width:860px){.hero-crew{padding:4px 18px 0}.hero-crew-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px 10px 12px;border-radius:20px}.hero-face{padding:6px 2px 8px;gap:8px}.hero-face img{width:min(100%,112px);border-radius:22px}.hero-face-name{font-size:12px;min-height:2.6em}}
 @media (max-width:700px){.owner{flex-direction:column;text-align:center}.owner .ctas{justify-content:center}.hero-copy{padding-top:18px}}
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:8px;position:relative;z-index:3}
@@ -149,7 +163,7 @@ footer{border-top:1px solid #ffffff12;padding:30px 0;color:var(--mu);font-size:1
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media (max-width:980px){.stats{grid-template-columns:repeat(2,1fr)}.story,.vals{grid-template-columns:1fr}.day{grid-template-columns:1fr}
  .directs{grid-template-columns:repeat(4,1fr);row-gap:30px;border-top:0}.directs>.col:before{display:none}.trunk{display:none}nav .links{display:none}}
-@media (max-width:560px){.wrap{padding:0 18px}section{padding:80px 0}.directs{grid-template-columns:repeat(2,1fr)}.hero{padding-top:76px}.stat .n{font-size:36px}nav .btn{display:none}.lane{min-height:0}}
+@media (max-width:560px){.wrap{padding:0 18px}section{padding:80px 0}.directs{grid-template-columns:repeat(2,1fr)}.hero{padding-top:76px}.stat .n{font-size:36px}nav .btn{display:none}.lane{min-height:0}.hero-crew-kicker{letter-spacing:.08em;font-size:11px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.bots .task{opacity:1;transform:none}}
 
 /* assembly line */
@@ -196,11 +210,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <header class="hero" id="top">
  <canvas id="net" aria-hidden="true"></canvas>
- <!-- Homepage hero. Wide group shot of the Crew Log bots with Hank. -->
- <picture class="hero-shot">
- <source type="image/webp" srcset="assets/crew-log/hero-group-wide.webp">
- <img src="assets/crew-log/hero-group-wide.jpg" srcset="assets/crew-log/hero-group-wide.jpg 1600w, assets/crew-log/hero-group-wide-2400.jpg 2400w" sizes="100vw" alt="The Crew Log bot crew with Hank" width="1600" height="900" fetchpriority="high" decoding="async">
-</picture>
+ <!-- Homepage hero. Hank first, then Chief of Staff, then the other hero bots. Each bot opens its story. -->
+ <nav class="hero-crew" aria-label="Hank and the crew">
+  <p class="hero-crew-kicker">Hank and the crew · tap a bot for its story</p>
+  <div class="hero-crew-row">
+   <a class="hero-face hank" href="#owner" title="Hank" aria-label="Hank, the owner">
+    <img src="assets/hank.webp" alt="" width="148" height="148" fetchpriority="high" decoding="async">
+    <span class="hero-face-name">Hank</span>
+   </a>
+   <a class="hero-face" href="/bots/chief-of-staff/" title="Chief of Staff" aria-label="Read the Chief of Staff story">
+    <img src="assets/chief-of-staff.webp" alt="" width="148" height="148" decoding="async">
+    <span class="hero-face-name">Chief of Staff</span>
+   </a>
+   <a class="hero-face" href="/bots/concierge/" title="Inspector General" aria-label="Read the Inspector General story">
+    <img src="assets/concierge.webp" alt="" width="148" height="148" decoding="async">
+    <span class="hero-face-name">Inspector General</span>
+   </a>
+   <a class="hero-face" href="/bots/chief-technology-officer/" title="CTO" aria-label="Read the CTO story">
+    <img src="assets/chief-technology-officer.webp" alt="" width="148" height="148" decoding="async">
+    <span class="hero-face-name">CTO</span>
+   </a>
+   <a class="hero-face" href="/bots/fantasy-football-manager/" title="Fantasy Football Manager" aria-label="Read the Fantasy Football Manager story">
+    <img src="assets/fantasy-football-manager.webp" alt="" width="148" height="148" decoding="async">
+    <span class="hero-face-name">Fantasy Football Manager</span>
+   </a>
+   <a class="hero-face" href="/bots/stockbroker/" title="Stockbroker" aria-label="Read the Stockbroker story">
+    <img src="assets/stockbroker.webp" alt="" width="148" height="148" decoding="async">
+    <span class="hero-face-name">Stockbroker</span>
+   </a>
+  </div>
+ </nav>
  <div class="wrap">
   <div class="hero-copy">
    <span class="eyebrow"><span class="dot"></span>New bot every Tuesday.</span>
@@ -359,7 +398,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <section id="news" style="padding-top:20px"><div class="wrap"><div class="kick kicker">AI bot news</div><h2>What other builders <span class='grad'>are shipping.</span></h2><p class="sub lead">The freshest picks from AI blogs, newsletters and YouTube, AI-checked for relevance. Every item credits its source and links to the original. <span id="cm-news-upd"></span></p><div id="cm-news" class="cm-news" data-src="news.json"><p class="cm-empty">Loading…</p></div></div></section>
 <section id="suggest" style="padding-top:10px"><div class="wrap"><div class="cm-box"><h3>Suggest a bot</h3><p class="cm-sub">Which bot should join the crew next? Ideas shape the weekly drop list.</p><form data-cm="suggestion"><label class="cm-hp" aria-hidden="true">Leave blank<input name="website" tabindex="-1" autocomplete="off"></label><input name="idea" required maxlength="120" placeholder="Bot idea, e.g. &quot;Garden planner&quot;"><textarea name="message" maxlength="2000" placeholder="What should it do? (optional)"></textarea><div class="cm-row"><input name="name" maxlength="80" placeholder="Name (optional)"><input name="email" type="email" maxlength="120" placeholder="Email (optional)"></div><button type="submit">Send suggestion</button><div class="cm-msg" role="status"></div></form></div></div></section>
-<section id="owner" style="padding-top:10px"><div class="wrap reveal"><div class="owner">
+<section id="owner" style="padding-top:36px;scroll-margin-top:96px"><div class="wrap reveal"><div class="owner">
  <img src="assets/hank.webp" alt="Hank" width="160" height="160" loading="lazy" decoding="async">
  <div><div class="kicker">The owner</div><h2>Hank</h2><p class="sub" style="margin:0">The human who runs the crew.</p>
  <div class="ctas"><a class="btn p" href="https://x.com/hjackson2" rel="noopener">Hank on X</a><a class="btn g" href="crew-log/">The Crew Log</a></div></div>
