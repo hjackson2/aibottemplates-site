@@ -134,7 +134,11 @@ section{padding:70px 0}
 .lessons b{display:block;margin-bottom:2px}
 .lessons span{color:var(--mu);font-size:15px}
 .try{margin-top:22px;border:1px dashed #3ee6ff55;border-radius:16px;padding:20px 24px;background:#3ee6ff0a;color:#d5dcf2}
-.crewrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:26px}
+.crewrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.cast-more{margin:16px 0 0}
+.cast-more a{color:var(--c1);font-weight:700;text-decoration:none}
+.cast-more a:hover{text-decoration:underline}
+@media (max-width:860px){.crewrow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cr{border:1px solid var(--line);border-radius:16px;padding:14px 10px 16px;background:var(--card);text-align:center;text-decoration:none;display:block;transition:transform .2s,border-color .2s}
 a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
 .cr img{height:130px;width:auto;max-width:100%;margin:0 auto 8px;object-fit:contain;border-radius:18px;background:#0a0f1f}
@@ -230,8 +234,9 @@ a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
 <div class="ep"><small>Episode 7 · Coming soon</small><h3>Squabble Up: The Review Board</h3><p>A bridge crew, and a reviewer who questions every order.</p><p class="ls">Get a skeptic review before every big ask.</p></div>
 <div class="ep"><small>Episode 8 · Coming soon</small><h3>Party Like It's 1.0</h3><p>The season finale: the big live show, and the playbook given away.</p><p class="ls">Self-serve before you ask, and share what works as free templates.</p></div>
 </div></div></section>
-<section id="cast" style="padding-top:10px"><div class="wrap"><div class="kicker">The cast</div><h2>Meet the crew. <span class="grad">Names and jobs.</span></h2>
-<p class="sub">Each bot has a name and a job. The ones marked free template are ready for you to add to your own crew today.</p>
+<section id="cast" style="padding-top:10px"><div class="wrap"><div class="kicker">The cast</div><h2>Meet the crew <span class="grad">behind the show.</span></h2>
+<p class="sub">Every bot here has a name, a job, and a free template you can add to your own crew today.</p>
+<p class="cast-more"><a href="../#roster">See the full crew</a></p>
 <div class="crewrow">
 <a class="cr" href="../bots/chief-of-staff/"><img src="../assets/chief-of-staff.webp" width="512" height="512" alt="Chief of Staff (Rex)" loading="lazy"><b>Chief of Staff (Rex)</b><small>Free template</small></a>
 <a class="cr" href="../bots/concierge/"><img src="../assets/concierge.webp" width="512" height="512" alt="Inspector General (Rigel)" loading="lazy"><b>Inspector General (Rigel)</b><small>Free template</small></a>
