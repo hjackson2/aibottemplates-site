@@ -121,6 +121,7 @@ h2{font-size:clamp(30px,4vw,50px);line-height:1.08;letter-spacing:-.03em;margin:
 .team .node{gap:3px}
 .team.nest{padding:6px 0 2px;margin:0;border-top:0;width:100%}
 .team.nest .av{width:48px;height:48px}
+.team.nest .st{font-size:9px;letter-spacing:.04em;max-width:120px}
 .node .st{max-width:140px;white-space:normal}
 .badge{display:grid;place-items:center;font-weight:800;color:#cfd8f5;letter-spacing:.02em;background:linear-gradient(135deg,#1b2650,#2b1b55)}
 .storylink{font:600 11px ui-monospace,monospace;letter-spacing:.06em;color:var(--c1);text-decoration:none}.storylink:hover{text-decoration:underline}.card .storylink{font-size:12.5px;text-align:center}
@@ -545,7 +546,7 @@ function av(a,name,cls='av'){return a?`<img class="${cls}" src="${A(a)}" alt="" 
 function node(name,a,label,status){const st=LIVE.has(name)?'live':'dim';const t=status||{live:'Free now',dim:'Not available yet'}[st];const shown=show(label||name);
  return `<div class="node ${st}" title="${shown}">${av(a,name)}<div class="nm">${shown}</div><div class="st">${t}</div>${st==='live'&&SLUG[name]?`<a class="storylink" href="bots/${SLUG[name]}/" aria-label="Read the ${shown} story">Read story</a>`:''}</div>`}
 function teamCount(items){return items.reduce((n,item)=>n+1+(item[2]?teamCount(item[2]):0),0)}
-function renderTeam(items,nested){return `<div class="team${nested?' nest':''}">${items.map(([n,a,kids])=>node(n,a)+(kids&&kids.length?renderTeam(kids,true):'')).join('')}</div>`}
+function renderTeam(items,nested,manager){return `<div class="team${nested?' nest':''}">${items.map(([n,a,kids])=>node(n,a,undefined,nested&&!LIVE.has(n)?`Not available yet<br>Under ${show(manager)}`:undefined)+(kids&&kids.length?renderTeam(kids,true,n):'')).join('')}</div>`}
 function teamAvatars(items){return items.flatMap(item=>[item[1],...(item[2]?teamAvatars(item[2]):[])])}
 let count=1,h=`<div class="cos">${node('Chief of Staff','chief-of-staff')}</div><div class="trunk"></div><div class="directs">`;
 ORG.forEach(o=>{count+=1+teamCount(o.t);h+=`<div class="col">${node(o.n,o.a,o.s)}${o.t.length?renderTeam(o.t):''}</div>`});
