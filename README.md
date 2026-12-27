@@ -7,7 +7,7 @@ Live site: [https://aibottemplates.com](https://aibottemplates.com)
 ## What's on the site
 
 - A homepage with the crew story, an org chart, and links to each template page.
-- Individual pages under `/bots/` for the templates listed on the site. As of 2026-12-14 the sitemap and homepage list 20 bots, starting with Chief of Staff (2026-10-06) and running through App Developer (2026-12-14). New templates are described as dropping on Tuesdays.
+- Individual pages under `/bots/` for the templates listed on the site. As of 2026-12-14 the sitemap and homepage list 20 bots, starting with Chief of Staff (2026-10-06) and running through App Developer (2026-12-14). New templates are added as they're ready.
 - Official `x.ai/bot/` share links and, for most releases, an X post. Three examples:
 
   - [Chief of Staff](https://x.ai/bot/npnG9DhKdJOlD1nmzJxXK)
@@ -15,7 +15,7 @@ Live site: [https://aibottemplates.com](https://aibottemplates.com)
   - [Health Coach](https://x.ai/bot/YT5ogjDNfbE9AW4OhfEo1)
 
  - **Build Better Bots: The Crew Log** — a short video series about building a bot crew ([/crew-log/](https://aibottemplates.com/crew-log/)). The [Season 1 preview](https://youtu.be/O79KmpNDC7w), [Episode 1](https://youtu.be/WmXNHMU8ft8), and [Episode 2](https://youtu.be/BJejz5iXf6I) are on YouTube. The site also points to [youtube.com/@AIBotTemplates](https://www.youtube.com/@AIBotTemplates) and [x.com/hjackson2](https://x.com/hjackson2).
- - A community-news section fed by `news.json`.
+ - A homepage videos section with Crew Log Episode 2 and Crew Log Shorts from the @AIBotTemplates YouTube channel.
  
  ## How it's built and hosted
  
@@ -29,7 +29,7 @@ Live site: [https://aibottemplates.com](https://aibottemplates.com)
  - `CNAME` — `aibottemplates.com`
  - `bots/` — one folder per template page
  - `crew-log/` — the Crew Log series page
- - `assets/`, `news.json`, `sitemap.xml`, `robots.txt`
+ - `assets/`, `sitemap.xml`, `robots.txt`
 
 ## Links
 
