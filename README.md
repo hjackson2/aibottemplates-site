@@ -1,6 +1,6 @@
 # aibottemplates-site
 
-Static site for **[AI Bot Templates](https://aibottemplates.com)** — free [Grok Bot](https://grok.com) templates from a personal bot crew, released one at a time in org-chart order. The site's line is "One person. A full executive team of AI bots." Every listed template is free.
+Static site for **[AI Bot Templates](https://aibottemplates.com)** — free [Grok Bot](https://grok.com) templates from a personal bot crew, added one at a time as they're ready. The site's line is "One person. A full executive team of AI bots." Every listed template is free.
 
 Live site: [https://aibottemplates.com](https://aibottemplates.com)
 
@@ -15,7 +15,7 @@ Live site: [https://aibottemplates.com](https://aibottemplates.com)
   - [Health Coach](https://x.ai/bot/YT5ogjDNfbE9AW4OhfEo1)
 
  - **Build Better Bots: The Crew Log** — a short video series about building a bot crew ([/crew-log/](https://aibottemplates.com/crew-log/)). The [Season 1 preview](https://youtu.be/O79KmpNDC7w), [Episode 1](https://youtu.be/WmXNHMU8ft8), and [Episode 2](https://youtu.be/BJejz5iXf6I) are on YouTube. The site also points to [youtube.com/@AIBotTemplates](https://www.youtube.com/@AIBotTemplates) and [x.com/hjackson2](https://x.com/hjackson2).
- - A homepage videos section with Crew Log Episode 2 and Crew Log Shorts from the @AIBotTemplates YouTube channel.
+ - A homepage videos section with the App Developer (Kepler) walkthrough and five Crew Log Shorts from the @AIBotTemplates YouTube channel.
  
  ## How it's built and hosted
  
