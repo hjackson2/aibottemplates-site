@@ -13,9 +13,9 @@
 <link rel="icon" href="../assets/chief-of-staff.webp" type="image/webp">
 <link rel="icon" href="../assets/favicon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<meta property="og:image" content="https://aibottemplates.com/assets/og-crew-log.jpg">
+<meta property="og:image" content="https://aibottemplates.com/assets/og-crew-log-v2.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://aibottemplates.com/assets/og-crew-log.jpg">
+<meta name="twitter:image" content="https://aibottemplates.com/assets/og-crew-log-v2.jpg">
 <style>
 :root{--bg:#05070f;--bg2:#0a0f1f;--card:#0e1428cc;--line:#1d2a4a;--tx:#e8ecf8;--mu:#93a0c2;--c1:#3ee6ff;--c2:#8b5cff;--c3:#ffcc4d;--ok:#3dffa8;--r:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -147,14 +147,20 @@ a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
 .owner h2{margin:6px 0 8px}
 @media (max-width:700px){.owner{flex-direction:column;text-align:center}.owner .ctas{justify-content:center}}
 .cr b{display:block;font-size:13px;line-height:1.25}.cr small{font:600 10px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
-.season{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:26px}
-.ep{border:1px solid var(--line);border-radius:var(--r);padding:20px;background:var(--card);border-top:3px solid var(--c2)}
-.ep.now{border-top-color:var(--ok)}
+.season{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:26px}
+.ep{grid-column:span 2;border:1px solid var(--line);border-radius:var(--r);padding:20px;background:var(--card);border-top:3px solid var(--c2)}
+.ep.now{grid-column:span 3;border-top-color:var(--ok);display:flex;flex-direction:column;gap:10px;padding:14px}
+.ep.now .yt-slot{margin:0}
+.ep.now .yt-watch{align-self:flex-start;margin-top:4px}
+@media (min-width:641px){.ep.now .yt-watch{margin-top:auto}}
 .ep small{font:600 11px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--c1)}
 .ep h3{margin:6px 0 6px;font-size:19px}.ep p{margin:0 0 6px;color:var(--mu);font-size:15px}.ep .ls{color:#c3cbe6}
+@media (max-width:980px){.season{grid-template-columns:repeat(2,minmax(0,1fr))}.ep,.ep.now{grid-column:auto}}
+@media (max-width:640px){.season{grid-template-columns:1fr}}
 .strip{margin-top:26px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);position:relative}
-.strip img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.strip img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 24px 18px;background:linear-gradient(transparent,#05070fe6);color:#e8ecf8;font-size:17px}
+@media (max-width:640px){.strip figcaption{position:static;background:var(--card);padding:12px 14px;font-size:15px}}
 .xpost[hidden]{display:none!important}
 .shorts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:16px}
 @media (max-width:1100px){.shorts{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -202,7 +208,7 @@ a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
 <div class="vid info"><h3><a href="https://youtu.be/WmXNHMU8ft8" rel="noopener">Episode 1 · One Bot Isn't a Team. This Is the Way.</a></h3><p><a href="https://youtu.be/WmXNHMU8ft8" rel="noopener">Seven bots, one human router, and the day a Chief of Staff took the call.</a></p><div class="ctas" style="margin:8px 4px 4px"><a class="btn g sm yt-watch" data-for="ep1" href="https://youtu.be/WmXNHMU8ft8" rel="noopener">Watch on YouTube</a></div></div>
 </div>
 <div id="episode-2">
-<section class="yt-slot" id="ep2" data-yt-id="SjWkAITToec" data-title="Fewer, Better Bots. The Trimming Games. | The Crew Log, Ep 2" hidden><div class="vid"><div class="yt-frame"><button class="poster" type="button" aria-label="Play: Fewer, Better Bots. The Trimming Games. | The Crew Log, Ep 2"><img src="../assets/crew-log/poster-ep2.webp" alt="The Crew Log Episode 2: Hank in the arena, The Trimming Games" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span><span class="dur">1:39</span></button></div></div></section>
+<section class="yt-slot" id="ep2" data-yt-id="SjWkAITToec" data-title="Fewer, Better Bots. The Trimming Games. | The Crew Log, Ep 2" hidden><div class="vid"><div class="yt-frame"><button class="poster" type="button" aria-label="Play: Fewer, Better Bots. The Trimming Games. | The Crew Log, Ep 2"><img src="../assets/crew-log/poster-ep2.webp" alt="The Crew Log Episode 2: Chief of Staff (Rex) in the arena, The Trimming Games" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span><span class="dur">1:39</span></button></div></div></section>
 <div class="vid info"><h3><a href="https://youtu.be/SjWkAITToec" rel="noopener">Episode 2 · Fewer, Better Bots. The Trimming Games.</a></h3><p><a href="https://youtu.be/SjWkAITToec" rel="noopener">A crowd of bots enters the arena. Nobody gets deleted. They merge.</a></p><div class="ctas" style="margin:8px 4px 4px"><a class="btn g sm yt-watch" data-for="ep2" href="https://youtu.be/SjWkAITToec" rel="noopener">Watch on YouTube</a></div></div>
 </div>
 </div>
@@ -225,7 +231,7 @@ a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
 <li><b>Four lines: what I own, don't own, ask first, report back.</b></li>
 <li><b>Before anything spends money, posts, or gets sent, it waits for a yes.</b></li>
 </ol>
-<figure class="strip"><img src="../assets/crew-log/scene-hq-ep2.webp" alt="Hank in the arena with the bot crew from Episode 2" loading="lazy" width="1280" height="720"><figcaption>One crew, clear jobs, one front door.</figcaption></figure>
+<figure class="strip"><img src="../assets/crew-log/scene-hq-ep2.webp" alt="Chief of Staff (Rex) with the bot crew at work in Episode 2" loading="lazy" width="1280" height="720"><figcaption>One crew, clear jobs, one front door.</figcaption></figure>
 </div></section>
 <section style="padding-top:10px"><div class="wrap"><div class="kicker">Episode 2 lessons</div><h2>Fewer, better bots. <span class="grad">Seven things to take away.</span></h2>
 <ol class="lessons">
@@ -241,8 +247,16 @@ a.cr:hover{transform:translateY(-3px);border-color:#3ee6ff80}
 <section style="padding-top:10px"><div class="wrap"><div class="kicker">Season 1</div><h2>Eight episodes. <span class="grad">One true story each.</span></h2>
 <p class="sub">Later episodes are planned. New templates are added as they're ready.</p>
 <div class="season">
-<a class="ep now" href="https://youtu.be/WmXNHMU8ft8" rel="noopener" style="text-decoration:none"><small>Episode 1 · Out now</small><h3>One Bot Isn't a Team</h3><p class="ls">One bot can't do everything. Give every bot one job. It breaks in three places: context, rules, ownership.</p></a>
-<a class="ep now" href="https://youtu.be/SjWkAITToec" rel="noopener" style="text-decoration:none"><small>Episode 2 · Out now</small><h3>The Trimming Games</h3><p>Thirty-six bots enter the arena. The plan lands near twenty-two. Nobody gets deleted.</p><p class="ls">Fewer, better bots. Nobody gets deleted. Bots merge.</p></a>
+<div class="ep now">
+<section class="yt-slot" id="season-ep1" data-yt-id="WmXNHMU8ft8" data-title="One Bot Isn't a Team. This Is the Way. | The Crew Log, Ep 1" hidden><div class="yt-frame"><button class="poster" type="button" aria-label="Play: One Bot Isn't a Team. This Is the Way. | The Crew Log, Ep 1"><img src="../assets/crew-log/poster-ep1.webp" alt="The Crew Log Episode 1: Hank and the bot crew around the table, This Is the Way, One Bot Isn't a Team" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span><span class="dur">1:31</span></button></div></section>
+<small>Episode 1 · Out now</small><h3>One Bot Isn't a Team</h3><p class="ls">One bot can't do everything. Give every bot one job. It breaks in three places: context, rules, ownership.</p>
+<a class="btn g sm yt-watch" data-for="season-ep1" href="https://youtu.be/WmXNHMU8ft8" rel="noopener">Watch on YouTube</a>
+</div>
+<div class="ep now">
+<section class="yt-slot" id="season-ep2" data-yt-id="SjWkAITToec" data-title="Fewer, Better Bots. The Trimming Games. | The Crew Log, Ep 2" hidden><div class="yt-frame"><button class="poster" type="button" aria-label="Play: Fewer, Better Bots. The Trimming Games. | The Crew Log, Ep 2"><img src="../assets/crew-log/poster-ep2.webp" alt="The Crew Log Episode 2: Chief of Staff (Rex) in the arena, The Trimming Games" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span><span class="dur">1:39</span></button></div></section>
+<small>Episode 2 · Out now</small><h3>The Trimming Games</h3><p>Thirty-six bots enter the arena. The plan lands near twenty-two. Nobody gets deleted.</p><p class="ls">Fewer, better bots. Nobody gets deleted. Bots merge.</p>
+<a class="btn g sm yt-watch" data-for="season-ep2" href="https://youtu.be/SjWkAITToec" rel="noopener">Watch on YouTube</a>
+</div>
 <div class="ep"><small>Episode 3 · Planned</small><h3>Smooth Orchestrator</h3><p>A council chamber, and a Chief of Staff who calmly runs the room.</p><p class="ls">One front door, one approver, one list of what is waiting on you.</p></div>
 <div class="ep"><small>Episode 4 · Planned</small><h3>It's a Hard Bot Life</h3><p>The family business, built from nothing. The boss, buried in every decision.</p><p class="ls">Delegate with standing approvals.</p></div>
 <div class="ep"><small>Episode 5 · Planned</small><h3>Logs Don't Lie</h3><p>A lineup of suspect bots, and a twist only the logs could reveal.</p><p class="ls">Keep receipts. Read back the result.</p></div>
