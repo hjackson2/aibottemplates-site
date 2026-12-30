@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get started with AI Bot Templates: set up your free Grok Bot</title>
+<meta name="description" content="How to import a free AI Bot Templates template into Grok Bot, connect accounts, create a first routine, set approvals and build a crew.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Get started with AI Bot Templates: set up your free Grok Bot">
+<meta property="og:description" content="How to import a free AI Bot Templates template into Grok Bot, connect accounts, create a first routine, set approvals and build a crew.">
+<meta property="og:url" content="https://aibottemplates.com/getting-started/">
+<meta property="og:image" content="https://aibottemplates.com/assets/chief-of-staff.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Get started with AI Bot Templates: set up your free Grok Bot">
+<meta name="twitter:description" content="How to import a free AI Bot Templates template into Grok Bot, connect accounts, create a first routine, set approvals and build a crew.">
+<meta name="twitter:image" content="https://aibottemplates.com/assets/chief-of-staff.webp">
+<meta name="theme-color" content="#05070f">
+<link rel="canonical" href="https://aibottemplates.com/getting-started/">
+<link rel="icon" href="../assets/chief-of-staff.webp" type="image/webp">
+<link rel="icon" href="../assets/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<style>
+:root{--bg:#05070f;--bg2:#0a0f1f;--card:#0e1428cc;--line:#1d2a4a;--tx:#e8ecf8;--mu:#93a0c2;--c1:#3ee6ff;--c2:#8b5cff;--c3:#ffcc4d;--ok:#3dffa8;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#000;padding:8px 12px;border-radius:8px}
+:focus-visible{outline:2px solid var(--c1);outline-offset:3px;border-radius:6px}
+nav{position:fixed;inset:0 0 auto;z-index:20;backdrop-filter:blur(12px);background:#05070fb3;border-bottom:1px solid #ffffff10}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px;text-decoration:none}
+.brand img{width:32px;height:32px;border-radius:9px}
+nav .links{margin-left:auto;display:flex;gap:22px;font-size:14px;color:var(--mu)}
+nav .links a{text-decoration:none}nav .links a:hover{color:var(--tx)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s,box-shadow .2s;font-size:15px;border:0;cursor:pointer}
+.btn.p{background:linear-gradient(135deg,var(--c1),var(--c2));color:#05070f;box-shadow:0 8px 30px #3ee6ff40}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 12px 40px #8b5cff60}
+.btn.g{border:1px solid #ffffff30;color:var(--tx);background:#ffffff08}.btn.g:hover{background:#ffffff14}
+.btn.sm{padding:8px 16px;font-size:13px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--c1);padding:8px 14px;border:1px solid #3ee6ff40;border-radius:999px;background:#3ee6ff0d}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 12px var(--ok);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.grad{background:linear-gradient(100deg,var(--c1),var(--c2) 55%,var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent}
+section{padding:110px 0;scroll-margin-top:72px}
+.kicker{font:600 12px ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--c1)}
+h2{font-size:clamp(30px,4vw,50px);line-height:1.08;letter-spacing:-.03em;margin:10px 0 14px;font-weight:800}
+.sub{color:var(--mu);max-width:680px;font-size:18px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+.node{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.av{width:64px;height:64px;border-radius:50%;object-fit:cover;background:#0d1430;border:2px solid #2a3a66;flex:none}
+.node.live .av{border-color:var(--c1);box-shadow:0 0 0 4px #3ee6ff1f,0 0 26px #3ee6ff66}
+.node.next .av{border-color:var(--c3);box-shadow:0 0 0 4px #ffcc4d22,0 0 26px #ffcc4d66;animation:nextp 2.2s infinite}
+@keyframes nextp{50%{box-shadow:0 0 0 8px #ffcc4d10,0 0 36px #ffcc4d99}}
+.node.dim .av{filter:grayscale(.2) brightness(.92);opacity:.78;border-style:dashed}
+.node .nm{font-size:13px;font-weight:650;line-height:1.2;max-width:110px}
+.node.dim .nm{color:#6b7799}
+.node .st{font:600 10px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
+.node.next .st{color:var(--c3)}.node.dim .st{color:#55607f}
+.cos{display:flex;justify-content:center;position:relative}
+.cos .av{width:96px;height:96px}
+.trunk{width:2px;height:28px;margin:8px auto 0;background:linear-gradient(var(--c1),#3ee6ff40)}
+.directs{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;position:relative;padding-top:28px;border-top:2px solid #3ee6ff40;margin:0 4%}
+.directs>.col{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px}
+.directs>.col:before{content:"";position:absolute;top:-28px;left:50%;width:2px;height:28px;background:#3ee6ff40}
+.team{display:flex;flex-direction:column;gap:10px;align-items:center;padding-top:12px;border-top:1px dashed #2a3a66;width:100%}
+.team .av{width:40px;height:40px}.team .nm{font-size:11px;font-weight:500}
+.team .node{gap:3px}
+.badge{display:grid;place-items:center;font-weight:800;color:#cfd8f5;letter-spacing:.02em;background:linear-gradient(135deg,#1b2650,#2b1b55)}
+.pill{font:600 11px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#3dffa81a;color:var(--ok);width:max-content}
+.card.next .pill{background:#ffcc4d22;color:var(--c3)}
+footer{border-top:1px solid #ffffff12;padding:30px 0;color:var(--mu);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media (max-width:980px){.hero .wrap{grid-template-columns:1fr}.orbit{max-width:340px}.stats{grid-template-columns:repeat(2,1fr)}.story,.vals{grid-template-columns:1fr}.day{grid-template-columns:1fr}
+ .directs{grid-template-columns:repeat(4,1fr);row-gap:30px;border-top:0}.directs>.col:before{display:none}.trunk{display:none}nav .links{display:none}}
+@media (max-width:560px){.wrap{padding:0 18px}section{padding:80px 0}.directs{grid-template-columns:repeat(2,1fr)}.hero{padding-top:96px}.stat .n{font-size:36px}.orbit{max-width:280px}nav .btn{display:none}.lane{min-height:0}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.bots .task{opacity:1;transform:none}}
+
+
+.bh{position:relative;padding:130px 0 70px;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 20% 30%,#121c3d,#05070f 70%)}
+.bh:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:32px 32px;pointer-events:none}
+.bh .wrap{position:relative;display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center}
+.ring{position:relative;width:220px;height:220px;border-radius:50%;padding:5px;background:conic-gradient(var(--c1),var(--c2),var(--c3),var(--c1));box-shadow:0 0 70px #3ee6ff55}
+.ring .av{width:100%;height:100%;border:4px solid var(--bg)}.ring .badge{font-size:64px}
+.bh h1{font-size:clamp(38px,5.4vw,68px);line-height:1.04;letter-spacing:-.035em;margin:18px 0 10px;font-weight:850}
+.bh .role{font-size:20px;color:var(--mu)}
+.crumbs{font:500 13px ui-monospace,Menlo,monospace;color:var(--mu);margin-bottom:6px}.crumbs a{color:var(--c1);text-decoration:none}
+.disc{display:inline-block;margin-top:14px;font:600 12px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--c3);border:1px solid #ffcc4d55;border-radius:999px;padding:6px 12px;background:#ffcc4d10}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
+section{padding:70px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.panel{border:1px solid var(--line);border-radius:var(--r);padding:28px;background:linear-gradient(160deg,#0e1530,#070a16)}
+.panel p{color:#c3cbe6;margin:0;font-size:17px}
+.skills{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.skills li{border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 48px;background:var(--card);position:relative;color:#dfe5f7}
+.skills li:before{content:"";position:absolute;left:18px;top:22px;width:12px;height:12px;border-radius:3px;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 0 12px #3ee6ff88}
+.exs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:26px}
+.ex{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--card);border-top:3px solid var(--ok)}
+.ex h3{margin:0 0 8px;font-size:18px}.ex p{margin:0;color:var(--mu);font-size:15px}
+.teamg{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:26px}
+.tm{border:1px solid var(--line);border-radius:16px;padding:18px 12px;background:var(--card);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;text-decoration:none}
+.tm .av{width:64px;height:64px}.tm.live .av{border-color:var(--c1);box-shadow:0 0 0 4px #3ee6ff1f,0 0 22px #3ee6ff66}
+.tm.next .av{border-color:var(--c3);box-shadow:0 0 0 4px #ffcc4d22,0 0 22px #ffcc4d66}.tm.dim .av{filter:grayscale(.2) brightness(.92);opacity:.78;border-style:dashed}
+.tm b{font-size:14px}.tm .st{font:600 10px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
+.tm.next .st{color:var(--c3)}.tm.dim .st{color:#55607f}.tm.dim b{color:#8390b3}a.tm:hover{border-color:#3ee6ff80;transform:translateY(-3px)}a.tm{transition:transform .2s,border-color .2s}
+.empty{margin-top:22px;color:var(--mu);border:1px dashed var(--line);border-radius:16px;padding:22px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
+.pn a{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:var(--r);padding:18px;background:var(--card);text-decoration:none;transition:border-color .2s}
+.pn a:hover{border-color:#3ee6ff80}.pn .av{width:48px;height:48px;border-color:var(--c1)}.pn small{display:block;font:600 11px ui-monospace,monospace;letter-spacing:.1em;color:var(--c1);text-transform:uppercase}
+.pn .nx{justify-content:flex-end;text-align:right}
+.note{font-size:13px;color:#6b7799;margin-top:14px}
+@media (max-width:860px){.bh .wrap{grid-template-columns:1fr}.ring{width:160px;height:160px}.grid2,.pn{grid-template-columns:1fr}}
+
+</style>
+<link rel="stylesheet" href="../assets/community.css"><style>:root{--cm-line:#1d2a4a;--cm-card:#0e1428cc;--cm-mute:#93a0c2;--cm-accent:#3ee6ff}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://aibottemplates.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Getting started",
+      "item": "https://aibottemplates.com/getting-started/"
+    }
+  ]
+}</script>
+<style>
+.guide,.setup{max-width:860px;color:#c3cbe6;overflow-wrap:anywhere}
+.guide p,.guide li,.setup p,.setup li{font-size:17px;line-height:1.65}
+.guide a,.setup a,.guide-hero a{color:var(--c1);text-underline-offset:3px}
+.guide h2{color:var(--tx);margin-bottom:22px}
+.guide h3,.setup h3{color:var(--tx);font-size:21px;margin:28px 0 8px;line-height:1.3}
+.guide li,.setup li{margin:8px 0}
+.guide blockquote{margin:18px 0;padding:14px 20px;border-left:3px solid var(--c1);background:var(--card);border-radius:0 10px 10px 0}
+.guide blockquote p{margin:0;color:var(--tx)}
+[id]{scroll-margin-top:84px}
+main>section{padding:42px 0}
+.guide-hero{padding:110px 0 48px}
+.guide-hero .wrap{display:block;max-width:860px}
+.guide-hero .sub{margin:0 0 24px}
+.guide-toc,.botlinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px;padding-left:24px}
+.setup .disclaimer{border-left:3px solid var(--c3);padding:10px 16px;background:var(--card);color:var(--tx)}
+@media(max-width:640px){.guide-toc,.botlinks{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Primary"><div class="wrap">
+ <a class="brand" href="../"><img src="../assets/chief-of-staff.webp" alt="" width="32" height="32">AI Bot Templates</a>
+ <div class="links"><a href="../#story">The story</a><a href="../#crew">The crew</a><a href="../#day">Your day</a><a href="../#templates">Templates</a><a href="../getting-started/" aria-current="page">Getting started</a><a href="../crew-log/">Crew Log</a></div>
+ <a class="btn p sm" href="../#templates">Get the templates</a>
+</div></nav>
+<header class="bh guide-hero"><div class="wrap">
+ <div class="crumbs"><a href="../">Home</a> / Getting started</div>
+ <h1><span class="grad">Get started</span> with<br>AI Bot Templates</h1>
+ <p class="sub">Add one free bot template to Grok Bot, tell it how you work, and give it a small first job. Once that job works, you can put it on a schedule and add more bots.</p>
+ <p><a href="../#templates">Choose a template</a> · <a href="../crew-log/">Watch the Crew Log</a></p>
+</div></header>
+<main id="main">
+<section style="padding-bottom:0"><div class="wrap guide"><nav aria-label="On this page" style="position:static;backdrop-filter:none;background:none"><div class="kicker">On this page</div><ul class="guide-toc"><li><a href="#import">1. Import a template</a></li><li><a href="#first-conversation">2. Have the first conversation</a></li><li><a href="#connect">3. Connect accounts, starting with the least access</a></li><li><a href="#first-routine">4. Create your first routine</a></li><li><a href="#approvals">5. Set approvals and safety limits</a></li><li><a href="#crew">6. Build a crew</a></li><li><a href="#costs">7. Costs and usage</a></li><li><a href="#faq">8. Troubleshooting and FAQ</a></li><li><a href="#bot-setup">Set up a specific bot</a></li><li><a href="#crew-log">Watch how the crew works</a></li></ul></nav></div></section>
+<section id="import"><div class="wrap guide"><h2>1. Import a template</h2>
+<ol><li>Install Grok Bot from <a href="https://grok.com/product/bot">grok.com/product/bot</a> and sign in. The desktop app runs on macOS, Windows and Linux. There is also a mobile app for iPhone and Android. You need the Grok Bot app and a plan or trial that gives you access to it. See <a href="#costs">costs and usage</a> below.</li><li>Pick a bot from the <a href="../#templates">templates list</a>. Read its story, watch its walkthrough if you like, and select <strong>Get the template</strong>.</li><li>Preview the template on x.ai and choose <strong>Add to Grok Bot</strong>. Finish adding it in the Grok Bot app. The official docs use both <strong>Add to Grok Bot</strong> and <strong>Import Bot</strong> to describe adding a template.</li></ol>
+<p>Importing gives you your own copy of that bot. You don't get Hank's computer, logins or conversation history, so connect your own accounts and tell the bot about your preferences. Each template on this site is a separate bot; add any teammates you want from their own pages. Adding a template accepts the third-party bot terms shown on its preview.</p>
+<p>Official steps: <a href="https://docs.grok.com/grok-bot/get-started">Get started with Grok Bot</a> and <a href="https://docs.grok.com/grok-bot/bots#add-a-bot-from-a-template">Add a Bot from a template</a>.</p>
+</div></section>
+<section id="first-conversation"><div class="wrap guide"><h2>2. Have the first conversation</h2>
+<p>Open your new bot from the sidebar. If it hasn't started asking questions, send:</p>
+<blockquote><p>Let's get started. Walk me through setting you up, one question at a time. Don't connect any accounts or create routines until I agree.</p></blockquote>
+<p>Each template has setup questions for its own job. Many start with your name and time zone. A Chef needs to know how many people eat at home and whether anyone has allergies; a Sports Scout needs to know which teams you follow. The <strong>Set it up</strong> section on each <a href="#bot-setup">bot page</a> lists what that bot asks.</p>
+<p>Then give the bot a small, real task. Say what you want back, which sources to use, and where to stop. For example:</p>
+<blockquote><p>Plan three dinners from the groceries I'll list here. Give me a short shopping list for anything missing. Don't order anything.</p></blockquote>
+<p>When the result is close but not quite right, correct it. For a preference you want to keep, ask the bot to remember it. You can also ask, "What do you remember about me?" and correct or remove anything that's wrong. See <a href="https://docs.grok.com/grok-bot/bots#what-a-bot-remembers">What a Bot remembers</a>.</p>
+</div></section>
+<section id="connect"><div class="wrap guide"><h2>3. Connect accounts, starting with the least access</h2>
+<p>Start without connecting anything if you can. Paste text or attach a file for the first task, such as one contract, a bank export or a list of groceries. Connect an account when the bot needs ongoing access to do its job.</p>
+<ol><li>Ask the bot: "What's the minimum access you need for this task, and can you try it first with a file I send?"</li><li>Open <strong>Connect apps</strong> from the sidebar, or follow a <strong>Connect</strong> card in the chat. On mobile, tap your avatar at the top left and choose <strong>Connect apps</strong>.</li><li>Find the app and add it. Review the permissions the service asks for, then finish signing in through your browser.</li><li>Confirm the app appears under <strong>Installed</strong>. If the bot says the app is missing, check whether it shows <strong>Needs auth</strong> or <strong>Disconnected</strong>.</li></ol>
+<p>Tell the bot what it may do with that account and ask it to remember the limit. For example: "Remember: read my calendar only. Don't create, change or delete events without asking me." A calendar connection can include the ability to change events, so the instruction tells the bot how you want it to use that access. Add another connection only when a later job needs it.</p>
+<p>Keep in mind that a connected app is available to every bot on your account. All of your bots also share one cloud computer, including its files and signed-in browser sessions. Don't connect an account or put a file there if another of your bots shouldn't be able to use it.</p>
+<p>Never paste passwords, one-time codes or API keys into ordinary chat. Use the <strong>Connect</strong> card, a Secure Form, or the bot's request to take over its computer and sign in yourself. For your own Mac or Windows computer, the official docs recommend setting access to <strong>Never allow</strong> unless a bot has a specific reason to work on its local files. This setting is under <strong>Settings → Computer → Your computer</strong>.</p>
+<p>When a connection is no longer needed, ask a bot to remove the app. Removing an app signs it out.</p>
+<p>Official steps: <a href="https://docs.grok.com/grok-bot/computer-and-apps#connect-an-app">Connect an app</a>.</p>
+</div></section>
+<section id="first-routine"><div class="wrap guide"><h2>4. Create your first routine</h2>
+<p>Run a task once in chat and adjust the result until you're happy with it. Then ask the same bot to repeat it on a schedule:</p>
+<blockquote><p>Every Sunday at 5:00 PM, use my calendar to send me a short brief of the coming week in this chat. Tell me if you can't read the calendar. Don't change any events or message anyone.</p></blockquote>
+<p>Schedules use the time zone saved in Grok Bot under <strong>Settings</strong>, in the <strong>Bot</strong> section, labeled <strong>Timezone</strong>. Confirm six things with the bot: which bot owns the routine, the schedule and time zone, where the information comes from, what it should deliver, what needs your approval, and what to do if the information is missing.</p>
+<p>On desktop, click the bot's name at the top of the chat and open the <strong>Details</strong> tab to see its routines. A new routine waits until its next scheduled time; it doesn't run when you create it. If the routine offers <strong>Test</strong>, you can try it now. A test does real work and uses some of your usage, so test with safe inputs. You can pause, edit or delete the routine there, or ask the bot to do it.</p>
+<p>Some bots also offer routines during the first conversation, and some set up default ones at the end of it. Ask, "Which routines do you have, and when do they run?" before you finish setup.</p>
+<p>Official steps: <a href="https://docs.grok.com/grok-bot/skills-routines-and-automations">Skills and routines</a>.</p>
+</div></section>
+<section id="approvals"><div class="wrap guide"><h2>5. Set approvals and safety limits</h2>
+<p>In <a href="../crew-log/#episode-1">Crew Log Episode 1</a>, narrated by Chief of Staff (Rex), each bot gets a job with four parts: what it owns, what it doesn't own, what it asks about first, and what it reports back. Anything that spends money, posts or gets sent waits for a yes.</p>
+<p>Decide what your bot can do by itself. Research, summaries and drafts are good places to start. Tell the bot to ask you before it sends messages or invitations, publishes anything, buys something or moves money, deletes or overwrites data, changes permissions, or puts a change live. Each bot's page lists its own limits.</p>
+<p>Try this message:</p>
+<blockquote><p>Remember these limits: always ask me before sending, posting, buying, moving money, deleting, changing permissions or publishing. Show me a draft first.</p></blockquote>
+<p>Back up these instructions with approval rules. Grok Bot's Auto Review is on by default. Most actions run on their own; when an action needs your OK, the bot shows an approval card and waits. Leave Auto Review on, and add <strong>Ask first</strong> rules under <strong>Settings → General</strong>, in the <strong>Custom rules</strong> below the <strong>Auto-review</strong> switch. If an <strong>Ask first</strong> rule and an <strong>Allow automatically</strong> rule both match, <strong>Ask first</strong> wins.</p>
+<p>On an approval card, check what the bot plans to do and to whom. <strong>Allow once</strong> approves that action only. <strong>Always allow</strong> also saves a rule so similar actions can run later without asking. If you can't tell what an approval would do, ask the bot to explain or deny it.</p>
+<p>Only your own messages count as your requests to Auto Review; instructions inside an email or a web page don't. If a bot proposes something because of a message you didn't write, take a closer look before approving.</p>
+<p>Official guidance: <a href="https://docs.grok.com/grok-bot/approvals-security-and-privacy">Approvals, security, and privacy</a>.</p>
+</div></section>
+<section id="crew"><div class="wrap guide"><h2>6. Build a crew</h2>
+<p>Start with one bot and one job. If the job is a specific one, like planning meals, start with that specialist. If you already know you want a team, start with <a href="../bots/chief-of-staff/">Chief of Staff (Rex)</a>. If Hank started over, he'd set up a Chief of Staff on day one and plan out the areas he wants help with.</p>
+<p>Add the next bot when you have another recurring job, or when the first bot is covering too many different things. Two bots doing overlapping work can send you duplicate updates.</p>
+<p>When you have several bots, tell Chief of Staff (Rex) which bots you have and what each one does, and tell each new bot who coordinates the crew. Add each additional bot from its own page. You can make Chief of Staff (Rex) your primary bot, the main point of contact that coordinates work with your other bots.</p>
+<p>Bots can message each other to hand off work. Give each stage of a job one owner. Every reply, including messages between bots, counts toward your usage. Every so often, review which bots and routines are still useful. <a href="../crew-log/#episode-2">Crew Log Episode 2</a> covers how Hank's crew merged overlapping bots instead of deleting them.</p>
+<p>Keep one list of decisions you've made, or ask Chief of Staff (Rex) to keep one, so your bots don't ask you the same thing twice.</p>
+</div></section>
+<section id="costs"><div class="wrap guide"><h2>7. Costs and usage</h2>
+<p>The templates on AI Bot Templates are free. Running a bot uses your Grok Bot usage.</p>
+<ul><li>According to the official FAQ, Grok Bot is included with Premium, Super and Ultra on The X Subscription. Plus and Free on that subscription don't include it. Some legacy plans and linked subscriptions also give access.</li><li>Some accounts are offered a trial. The trial is a usage credit with a 7-day window. Check the <a href="https://docs.grok.com/grok-bot/faq#is-there-a-free-trial">official FAQ</a> for the terms of your trial.</li><li>Check your usage at <a href="https://grok.com/dashboard">grok.com/dashboard</a>, or in Grok Bot under <strong>Settings → Usage &amp; billing</strong>.</li><li>Each routine run spends usage. Start with one weekly or daily routine, and pause routines you don't need.</li><li>Usage past your included amount can cost extra, depending on your plan and settings. The <a href="https://docs.grok.com/grok-bot/faq#how-do-i-stop-charges-after-my-weekly-usage-runs-out">FAQ on stopping extra charges</a> explains how to limit it.</li><li>Some connected services have their own requirements. For example, the X app needs X API credits on your X developer account.</li></ul>
+<p>Plans change, so check the <a href="https://docs.grok.com/grok-bot/faq#how-much-does-grok-bot-cost">current cost FAQ</a> before you subscribe.</p>
+</div></section>
+<section id="faq"><div class="wrap guide"><h2>8. Troubleshooting and FAQ</h2>
+<h3>The template won't open in Grok Bot</h3>
+<p>Check that the Grok Bot app is installed and that you're signed in. You need the app to finish adding a template. If you don't have the app, use <strong>Download</strong> on the template preview.</p>
+<h3>I can't find the bot I added</h3>
+<p>Fully quit and reopen Grok Bot, and confirm you're signed in to the same account. Check <strong>Hidden Bots</strong> on desktop or <strong>Show Hidden Bots</strong> on mobile. Don't reset anything just to look for a missing bot.</p>
+<h3>Does importing a template connect my accounts?</h3>
+<p>You get a copy of the bot, without Hank's computer, logins or conversation history. Connect the services you choose after importing, or start by sending the bot a file.</p>
+<h3>Can I use one bot without the rest of the crew?</h3>
+<p>You can add a single bot from its own page. If you later want the reporting lines shown on this site, add the other bots and tell them how they should work together.</p>
+<h3>The bot says an app isn't connected</h3>
+<p>Adding an app doesn't always mean you're signed in. Open <strong>Connect apps</strong>, check the app's status, and choose <strong>Authenticate</strong> or <strong>Reconnect</strong> if needed. If it says <strong>Disabled by team admin</strong>, ask your team admin.</p>
+<h3>My routine didn't run</h3>
+<p>Open the routine and check that it isn't paused and that its schedule and time zone are right. Also check that its connected apps are still signed in and that you have usage left. If this is a new routine, it waits for its next scheduled time.</p>
+<h3>The bot seems stuck</h3>
+<p>Look in the conversation for a question, an approval card or a sign-in request. Send a short correction if it's going the wrong way, or send "Stop now" to end the work.</p>
+<h3>An approval expired</h3>
+<p>Approvals from routines, other bots or other background work expire after about 30 minutes, and the action doesn't run. Ask the bot to try again if you still want it.</p>
+<h3>The bot remembers something wrong</h3>
+<p>Tell it what's correct, or ask it to forget that fact. If you want to stop a scheduled task, ask the bot to pause or delete that routine.</p>
+<h3>Can I change how my bot works later?</h3>
+<p>Yes. Tell your bot what to do differently and ask it to remember.</p>
+<h3>How do I stop using a bot?</h3>
+<p>Pause its routines first if you only want the scheduled work to stop. Hiding a bot keeps it active, including its routines. Deleting a bot erases its conversations, memory and routines and can't be undone; files and sign-ins on the shared computer may remain.</p>
+<p>More fixes are in the official <a href="https://docs.grok.com/grok-bot/troubleshooting">troubleshooting guide</a>. If something on this site is wrong or confusing, you can leave feedback on any <a href="../#templates">bot page</a>. Please don't include private information.</p>
+</div></section>
+<section id="bot-setup"><div class="wrap guide"><h2>Set up a specific bot</h2>
+<ul class="botlinks"><li><a href="../bots/chief-of-staff/#setup">Chief of Staff (Rex)</a></li><li><a href="../bots/entrepreneur/#setup">Entrepreneur (Leo)</a></li><li><a href="../bots/health-coach/#setup">Health Coach (Zenith)</a></li><li><a href="../bots/chief-administrative-officer/#setup">Chief Administrative Officer (Lux)</a></li><li><a href="../bots/concierge/#setup">Inspector General (Rigel)</a></li><li><a href="../bots/sports-agent/#setup">Sports Agent (Helios)</a></li><li><a href="../bots/apa-league-manager/#setup">APA League Manager (Zagan)</a></li><li><a href="../bots/chief-technology-officer/#setup">Chief Technology Officer (Lumen)</a></li><li><a href="../bots/chief-financial-officer/#setup">Chief Financial Officer (Celeste)</a></li><li><a href="../bots/legal-advisor/#setup">Legal Advisor (Claudia)</a></li><li><a href="../bots/side-hustle-builder/#setup">Side Hustle Builder (Nova)</a></li><li><a href="../bots/fantasy-football-manager/#setup">Fantasy Football Manager (Sirius)</a></li><li><a href="../bots/sports-scout/#setup">Sports Scout (Helix)</a></li><li><a href="../bots/family-app-builder/#setup">Family App Builder</a></li><li><a href="../bots/stockbroker/#setup">Stockbroker (Liora)</a></li><li><a href="../bots/workout/#setup">Workout (Perseus)</a></li><li><a href="../bots/chef/#setup">Chef (Sal)</a></li><li><a href="../bots/travel-agent/#setup">Travel Agent (Altair)</a></li><li><a href="../bots/the-morning-newspaper/#setup">The Morning Newspaper (Eve)</a></li><li><a href="../bots/app-developer/#setup">App Developer (Kepler)</a></li></ul>
+</div></section>
+<section id="crew-log"><div class="wrap guide"><h2>Watch how the crew works</h2>
+<p><a href="../crew-log/">Build Better Bots: The Crew Log</a> is narrated by Chief of Staff (Rex). Start with <a href="../crew-log/#episode-1">Episode 1</a> for the story of how the crew got a coordinator, then watch <a href="../crew-log/#episode-2">Episode 2</a> to see how overlapping bots were merged.</p>
+<p>Chief Financial Officer (Celeste), Stockbroker (Liora), Legal Advisor (Claudia) and Health Coach (Zenith) don't provide financial, investment, legal or medical advice. Talk to a qualified professional about those decisions.</p>
+<p>Made with AI tools.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 AI Bot Templates · Built by Hank Jackson using Grok Bot · Made with AI tools</span><span>Templates are free. Chief Financial Officer (Celeste), Stockbroker (Liora), Legal Advisor (Claudia) and Health Coach (Zenith) are not financial, investment, legal or medical advice.</span><a class="btn g sm" href="https://grok.com/refer/bot?code=J4MZQ5VHDWBC" target="_blank" rel="noopener" style="align-self:center">Try Grok Bot free</a><p style="font-size:12px;color:var(--mu);margin:10px 0 0;flex-basis:100%">AI Bot Templates is an independent fan project by Hank Jackson. Not affiliated with, sponsored or endorsed by xAI. Grok and Grok Bot are trademarks of their owner and are used here only to describe what these templates work with.</p><p style="font-size:12px;flex-basis:100%;margin:0">Made with AI tools.</p></div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3c69864318694514938088a33fb11db5"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
