@@ -133,12 +133,30 @@ section{padding:70px 0}
   ]
 }
 </script>
+<style>
+.guide,.setup{max-width:860px;color:#c3cbe6;overflow-wrap:anywhere}
+.guide p,.guide li,.setup p,.setup li{font-size:17px;line-height:1.65}
+.guide a,.setup a,.guide-hero a{color:var(--c1);text-underline-offset:3px}
+.guide h2{color:var(--tx);margin-bottom:22px}
+.guide h3,.setup h3{color:var(--tx);font-size:21px;margin:28px 0 8px;line-height:1.3}
+.guide li,.setup li{margin:8px 0}
+.guide blockquote{margin:18px 0;padding:14px 20px;border-left:3px solid var(--c1);background:var(--card);border-radius:0 10px 10px 0}
+.guide blockquote p{margin:0;color:var(--tx)}
+[id]{scroll-margin-top:84px}
+main>section{padding:42px 0}
+.guide-hero{padding:110px 0 48px}
+.guide-hero .wrap{display:block;max-width:860px}
+.guide-hero .sub{margin:0 0 24px}
+.guide-toc,.botlinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px;padding-left:24px}
+.setup .disclaimer{border-left:3px solid var(--c3);padding:10px 16px;background:var(--card);color:var(--tx)}
+@media(max-width:640px){.guide-toc,.botlinks{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Primary"><div class="wrap">
  <a class="brand" href="../../"><img src="../../assets/chief-of-staff.webp" alt="" width="32" height="32">AI Bot Templates</a>
- <div class="links"><a href="../../#story">The story</a><a href="../../#crew">The crew</a><a href="../../#day">Your day</a><a href="../../#templates">Templates</a><a href="../../crew-log/">Crew Log</a></div>
+ <div class="links"><a href="../../#story">The story</a><a href="../../#crew">The crew</a><a href="../../#day">Your day</a><a href="../../#templates">Templates</a><a href="../../getting-started/">Getting started</a><a href="../../crew-log/">Crew Log</a></div>
  <a class="btn p sm" href="https://x.ai/bot/npnG9DhKdJOlD1nmzJxXK" rel="noopener">Get the template</a>
 </div></nav>
 <header class="bh"><div class="wrap">
@@ -170,6 +188,21 @@ section{padding:70px 0}
  <div class="kicker">Its team</div><h2>Who reports <span class="grad">to it.</span></h2>
  <p class="sub">Released bots glow and link to their stories.</p>
  <div class="teamg"><a class="tm live" href="../entrepreneur/"><img class="av" src="../../assets/entrepreneur.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Entrepreneur (Leo)</b><span class="st">Free now · Read story</span></a><a class="tm live" href="../health-coach/"><img class="av" src="../../assets/health-coach.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Health Coach (Zenith)</b><span class="st">Free now · Read story</span></a><a class="tm live" href="../chief-administrative-officer/"><img class="av" src="../../assets/chief-administrative-officer.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Chief Administrative Officer (Lux)</b><span class="st">Free now · Read story</span></a><a class="tm live" href="../concierge/"><img class="av" src="../../assets/concierge.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Inspector General (Rigel)</b><span class="st">Free now · Read story</span></a><a class="tm live" href="../sports-agent/"><img class="av" src="../../assets/sports-agent.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Sports Agent (Helios)</b><span class="st">Free now · Read story</span></a><a class="tm live" href="../chief-technology-officer/"><img class="av" src="../../assets/chief-technology-officer.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Chief Technology Officer (Lumen)</b><span class="st">Free now · Read story</span></a><a class="tm live" href="../chief-financial-officer/"><img class="av" src="../../assets/chief-financial-officer.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Chief Financial Officer (Celeste)</b><span class="st">Free now · Read story</span></a><a class="tm live" href="../legal-advisor/"><img class="av" src="../../assets/legal-advisor.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Legal Advisor (Claudia)</b><span class="st">Free now · Read story</span></a></div>
+</div></section>
+<section id="setup" style="padding-top:10px"><div class="wrap setup"><div class="kicker">Setup</div>
+<h2>Set it up</h2>
+<h3>What to connect</h3>
+<p>Start with no connections and list any bots you already have. Optional later: a read-only calendar, a dedicated AgentMail email inbox for Chief of Staff (Rex), an Inkbox SMS/phone service for time-sensitive texts, and your home computer.</p>
+<h3>What it asks you first</h3>
+<p>Starts by asking: What should I call you, and what time zone are you in? Next topics: which bots you already run and who reports to whom, which services to connect, what you may allow without asking, any off-limits topics or people, how you want updates, and which check-in routines you want.</p>
+<h3>Three things to ask it first</h3>
+<ol><li>Here's the list of bots I run and what each one does. Who should handle which jobs?</li><li>Draft a shared set of rules for my crew, separating what they can do alone from what needs my OK.</li><li>Give me a short summary of anything across my crew that's waiting on me.</li></ol>
+<h3>Who it works with</h3>
+<p><a href="../entrepreneur/">Entrepreneur (Leo)</a>, <a href="../health-coach/">Health Coach (Zenith)</a>, <a href="../chief-administrative-officer/">Chief Administrative Officer (Lux)</a>, <a href="../concierge/">Inspector General (Rigel)</a>, <a href="../sports-agent/">Sports Agent (Helios)</a>, <a href="../chief-technology-officer/">Chief Technology Officer (Lumen)</a>, <a href="../chief-financial-officer/">Chief Financial Officer (Celeste)</a>, <a href="../legal-advisor/">Legal Advisor (Claudia)</a>.</p>
+<h3>Approval limits</h3>
+<p>By default, asks before every send, post, delete or purchase, and before anything sent in your name. Creates only the routines you agree to during setup.</p>
+<p><a href="https://x.ai/bot/npnG9DhKdJOlD1nmzJxXK">Get the Chief of Staff (Rex) template</a> · <a href="../../getting-started/">Read the full setup guide</a></p>
+
 </div></section>
 <section style="padding-top:10px"><div class="wrap">
  <div class="panel" style="text-align:center"><h2>Add Chief of Staff (Rex) <span class="grad">to your crew.</span></h2><p class="sub" style="margin:0 auto 6px">Free. Open the template in Grok Bot, or read the X launch post.</p>
