@@ -14,7 +14,7 @@ Live site: [https://aibottemplates.com](https://aibottemplates.com)
   - [Chief Administrative Officer](https://x.ai/bot/sqJpRQBtQTdPJ-L1C8-7k)
   - [Health Coach](https://x.ai/bot/YT5ogjDNfbE9AW4OhfEo1)
 
- - **Build Better Bots: The Crew Log** — a short video series about building a bot crew ([/crew-log/](https://aibottemplates.com/crew-log/)). The [Season 1 preview](https://youtu.be/O79KmpNDC7w), [Episode 1](https://youtu.be/WmXNHMU8ft8), and [Episode 2](https://youtu.be/SjWkAITToec) are on YouTube. The site also points to [youtube.com/@AIBotTemplates](https://www.youtube.com/@AIBotTemplates) and [x.com/hjackson2](https://x.com/hjackson2).
+ - **Build Better Bots: The Crew Log** — a short video series about building a bot crew ([/crew-log/](https://aibottemplates.com/crew-log/)). The [Season 1 preview](https://youtu.be/O79KmpNDC7w), [Episode 1](https://youtu.be/WmXNHMU8ft8), [Episode 2](https://youtu.be/SjWkAITToec), and [Episode 3](https://youtu.be/ZK6AdZKyfqI) are on YouTube. The site also points to [youtube.com/@AIBotTemplates](https://www.youtube.com/@AIBotTemplates) and [x.com/hjackson2](https://x.com/hjackson2).
  - A homepage videos section with the App Developer (Kepler) walkthrough and five Crew Log Shorts from the @AIBotTemplates YouTube channel.
  
  ## How it's built and hosted
